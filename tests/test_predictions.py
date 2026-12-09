@@ -57,3 +57,15 @@ def test_P10_zeros_sit_at_nz_minus_half():
     z = zero_radii(e, n, X, Y); rad = np.mean([q[0] for q in z])
     nz = (rad**2 - R**2)/(rad**2 + R**2)
     assert len(z) == 2 and abs(nz + 0.5) < 0.06                                   # London prediction n_z = -1/(2Q)
+
+
+def test_three_coupling_stiffness_formulas():
+    from s7_three_coupling import Lattice
+    for g in (0.3, 0.8, 1.0):
+        lat = Lattice(12, g); r1, r2, r3 = lat.stiffness(); c = min(1.0, 1/(2*g))
+        if g < 0.5:
+            assert abs(r1 - (2-g)/np.sqrt(3)) < 1e-12 and abs(r3) < 1e-12
+        else:
+            assert abs(r1 - np.sqrt(3)*g*c*c) < 1e-12 and abs(r2 - g*(2*c*c+1)/np.sqrt(3)) < 1e-12 and abs(r3 - g*(1-c*c)/np.sqrt(3)) < 1e-12
+    lat = Lattice(12, 1.0); r1, r2, r3 = lat.stiffness()
+    assert abs(r1 - r3) < 1e-12 and abs(r2 - 2*r1) < 1e-12      # 120-degree state: in-plane axes equivalent, normal axis twice as stiff
