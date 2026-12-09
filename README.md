@@ -32,7 +32,7 @@
 | P9 | E_e = 2πQρ_e ln(R/ξ_e) + const | [증명] | 기울기 0.951 (예측 0.942), Q=2: 1.945 (예측 1.885) | fig7b |
 | P10 | 영점은 n_z = −1/(2Q) 인 고리 위 | [증명] | Q=1: −0.494 (R=20), Q=2: −0.267 (R=14) | fig7a |
 | P11 | Y: 공면 배위 공간이 원 둘 → α = 0; V: 원 하나 → α = π (4절 링크) | [증명, b → 0] | P5 와 같음 | fig4 |
-| P12 | Y 접합의 벽 비틀림 Δ″ = Δ/(ℓr) | [추측, 한 매개변수 맞춤] | ℓ = 37.3, 37.9, 잔차 0.4° | fig7d |
+| P12 | Y 접합의 벽 비틀림 Δ″ = Δ/(ℓr) | [수치확인, 코어 기제는 추측] | ℓ = 37.3, 37.9 (L = 96), 40.6 (L = 192) | fig7d |
 
 | P14 | 세 결합 모형: ρ₁ = √3J′c², ρ₂ = J′(2c²+1)/√3, ρ₃ = J′(1−c²)/√3, c = 1/2g | [증명] | 격자 값과 0.1–0.6% 일치 | — |
 | P15 | 축 기울기 문턱 (ρ₃−ρ₁)/ρ₂ = [π/2 ln(R/a)]², 즉 g = 1 바로 위 | [증명] | 스핀 모형: g = 1.15–1.20 (R = 11.6), 1.10–1.15 (R = 23.7) | — |
@@ -40,7 +40,7 @@
 
 P13 (크기 선택 R* = √(A/πρ_e))은 스핀 모형 시험에서 확인되지 않았다: g = 0.56, J₂ = 0.075 에서 스커미온이 붕괴한다.
 
-유도는 `notes/analytic-derivations.md`, 세 결합 모형의 계수는 `notes/three-coupling-model.md` 에 있다. 미확인: 유한온도 전환율, 스커미온에서 온 쌍의 축 기울기 문턱, Y 접합 무늬의 큰 계 거동, SO(3) 대칭에서 스커미온을 안정화하는 방법.
+유도는 `notes/analytic-derivations.md`, 세 결합 모형의 계수는 `notes/three-coupling-model.md` 에 있다. 범위: n 을 고정한 준정적 계산. 범위 밖(후속): n 이 움직이는 왕복 동역학, 유한온도 전환율, SO(3) 대칭에서 스커미온을 안정화하는 방법.
 
 ## 폴더
 
@@ -94,6 +94,8 @@ python ../scripts/m2_quartic_stiffness.py       # 4차 강성 A (J2 유무), Lut
 python ../scripts/m3_stable_skyrmion.py 0.56 0.075 3    # 전체 완화: 스커미온 붕괴 (P13 반례)
 python ../scripts/m4_energy_vs_radius_canted.py 0.56 0.0 4,6,8,11,15   # 공면 쪽 E(R)
 python ../scripts/m5_zeros_in_spin_model.py     # 스핀 모형에서 e 의 소용돌이 위치
+python ../scripts/p8_asymmetric_and_zeros.py    # 비대칭 팽이의 킨크 에너지, 준뉴턴 최소화로 본 소용돌이 위치
+python ../scripts/y_junction_large.py 192       # 두 배 큰 계의 Y 접합 (s2_Yuni_L192.pkl)
 ```
 
 `scripts/s3_slow_sweep.py` 는 K 를 천천히 바꾸는 시도이며, DMI 줄무늬 불안정 때문에 스커미온이 유지되지 않는다 (기록용).
