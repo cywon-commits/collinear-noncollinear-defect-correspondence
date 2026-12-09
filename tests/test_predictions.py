@@ -1,0 +1,34 @@
+"""Small-system checks of the numbered predictions (P1, P7) in the research plan. Run: pytest tests/"""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+import numpy as np
+from s1_skyrmion_vortices import skyrmion, relax, vorticity, plaquette_flux
+from s6_aniso import run
+
+
+def zeros_of_e(Q, L=48, R=6):
+    n, X, Y = skyrmion(L, R, Q)
+    e = relax(n, -0.3, steps=6000)
+    w = np.rint(vorticity(e, n)[0])
+    return plaquette_flux(n).sum()/(4*np.pi), int(np.abs(w).sum()), int(w.sum())
+
+
+def test_P1_skyrmion_forces_2Q_vortices():
+    for Q in (1, 2):
+        Qn, nzeros, wsum = zeros_of_e(Q)
+        assert abs(abs(Qn) - Q) < 1e-6
+        assert nzeros == 2*Q            # 2Q zeros of the transverse order
+        assert wsum == round(2*Qn)      # sum of vorticities = 2Q (same sign convention)
+
+
+def growth_rate(lam, L=26):
+    R = (L-1)/2 - 0.5
+    f, inside, X, Y, h, c = run(L, lam, int(1.6*R*R/0.1), tilt=1e-7)
+    m = (h[:, 0] > 0.8*R*R) & (h[:, 1] < 1e-2) & (h[:, 1] > 1e-13)
+    return np.polyfit(h[m, 0], np.log(h[m, 1]), 1)[0]
+
+
+def test_P7_axis_tilt_threshold_between_1_and_1p3():
+    assert growth_rate(1.0) < 0       # vortex about n is stable at the isotropic point
+    assert growth_rate(1.15) < 0      # still stable below lambda_c(R=12) = 1.185
+    assert growth_rate(1.3) > 0       # rotation axis tilts above threshold
