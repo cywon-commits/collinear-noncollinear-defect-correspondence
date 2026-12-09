@@ -27,9 +27,14 @@
 | P3 | 테두리 감김 m 에서 매끈한 상태는 \|Q\| = m/2, E → 4πρ | [증명] | m=2: Q = −1, E = 13.16, 13.02, 12.89, 12.82 (R = 8, 12, 16, 24; 4π = 12.57) | fig2 |
 | P4, P5 | α_Y = 0, α_V = π | [수치확인] | 직선 벽 세 방향에서 0.000°, ±180.000°; V 접합 감김 −½, Y 접합 0 | fig4 |
 | P6 | Q = ½Σwp | [증명] | Q = −1 유지, (w,p) = (+1,−1), (−1,+1) | fig3 |
-| P7 | λ_c = 1 + [π / 2 ln(R/a)]² | [수치확인] | λ_c = 1.185, 1.124, 1.101 (R = 12, 24, 40), a ≈ 0.27 | fig6 |
+| P7 | λ_c = 1 + [π / 2 ln(R/a)]², 일반 모드 c_m = m(m − Nλ) | [증명] | λ_c = 1.185, 1.124, 1.101 (R = 12, 24, 40), a ≈ 0.27; λ ≤ 1 감쇠율 = −j₀₁²/R_b² | fig6 |
+| P8 | ΔE = 4πρ_n√(1−λ) (축 뒤집기 킨크) | [증명, 상한] | 격자 12.48, 8.59, 5.63, 2.89 (λ = 0, 0.5, 0.75, 0.9), 예측과 1% 이내 | fig7c |
+| P9 | E_e = 2πQρ_e ln(R/ξ_e) + const | [증명] | 기울기 0.951 (예측 0.942), Q=2: 1.945 (예측 1.885) | fig7b |
+| P10 | 영점은 n_z = −1/(2Q) 인 고리 위 | [증명] | Q=1: −0.494 (R=20), Q=2: −0.267 (R=14) | fig7a |
+| P11 | Y: 공면 배위 공간이 원 둘 → α = 0; V: 원 하나 → α = π (4절 링크) | [증명, b → 0] | P5 와 같음 | fig4 |
+| P12 | Y 접합의 벽 비틀림 Δ″ = Δ/(ℓr) | [추측, 한 매개변수 맞춤] | ℓ = 37.3, 37.9, 잔차 0.4° | fig7d |
 
-미확인: 유한온도 전환율, 스커미온 위의 e 에 대한 선형 문제와 4차 항 단계, 벽 단면의 해석해, Y 접합 위상 무늬의 원인.
+유도는 `notes/analytic-derivations.md` 에 있다. 미확인: 유한온도 전환율, 스커미온에서 온 쌍의 축 기울기 문턱, Y 접합 무늬의 큰 계 거동, 세 결합 모형에서 4차 강성 A 의 부호.
 
 ## 폴더
 
@@ -43,6 +48,7 @@
 - `figures/` 그림 스크립트와 출력
 - `data/` 완화된 상태(pickle)
 - `tests/` 작은 계에서 P1, P7 을 확인하는 단위 테스트
+- `notes/` 해석 유도 정리
 - `manuscript/` 원고 (아직 없음)
 
 ## 재현
@@ -50,7 +56,7 @@
 스크립트는 `data/` 에서 실행한다 (입출력 파일이 현재 폴더 기준).
 
 ```bash
-pytest tests/                                   # P1, P7 작은 계 확인 (약 6초)
+pytest tests/                                   # P1, P7, P8, P10 작은 계 확인
 
 cd data
 python ../src/s1_skyrmion_vortices.py           # fig1
@@ -68,6 +74,14 @@ python ../figures/fig3.py                       # fig3
 python ../figures/fig5.py                       # fig5
 python ../src/s6_aniso.py 26 1.0,1.1,1.15,1.2 a # 축 기울기 성장률 (R=12)
 python ../figures/fig6.py                       # fig6
+python ../scripts/p10_zero_positions.py 1:6,1:9,1:14,2:8        # 영점 위치와 E_e (r=-0.3)
+python ../scripts/p10_zero_positions.py 1:20,2:14 -0.3
+python ../scripts/p10_zero_positions.py 1:11,1:17 -0.08
+python ../scripts/p8_kink_energy.py             # 축 뒤집기 킨크 에너지
+python ../scripts/p7_pair_threshold.py 26 1.0,1.1,1.2,1.3       # 같은 부호 쌍(테두리 감김 2)의 문턱
+python ../scripts/y_junction_lbfgs.py s2_Yuni.pkl s2_Y2.pkl     # Y 접합 상태의 수렴 확인
+python ../scripts/y_junction_twist_profile.py   # 벽 비틀림 Δ(r) 와 맞춤
+python ../figures/fig7.py                       # fig7
 ```
 
 `scripts/s3_slow_sweep.py` 는 K 를 천천히 바꾸는 시도이며, DMI 줄무늬 불안정 때문에 스커미온이 유지되지 않는다 (기록용).

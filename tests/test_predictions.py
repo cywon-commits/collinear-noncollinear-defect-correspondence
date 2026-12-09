@@ -32,3 +32,28 @@ def test_P7_axis_tilt_threshold_between_1_and_1p3():
     assert growth_rate(1.0) < 0       # vortex about n is stable at the isotropic point
     assert growth_rate(1.15) < 0      # still stable below lambda_c(R=12) = 1.185
     assert growth_rate(1.3) > 0       # rotation axis tilts above threshold
+
+
+def test_P8_axis_flip_kink_energy():
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    from p8_kink_energy import frame
+    from s6_aniso import energy
+    L = 162; Rd = (L-1)/2 - 0.5; r0 = 8
+    for lam in (0.0, 0.5):
+        k = np.sqrt(1-lam); c = np.array([lam/2, lam/2, 1-lam/2])
+        f0, ins = frame(L, lambda r: 0*r); f1, ins = frame(L, lambda r: 2*np.arctan((r0/r)**k))
+        pred = 4*np.pi*k*0.5*(np.tanh(k*np.log(Rd/r0)) + np.tanh(k*np.log(r0/0.5)))
+        assert abs(energy(f1, ins, c) - energy(f0, ins, c) - pred) < 0.02*pred   # 4 pi rho_n sqrt(1-lambda), truncated to the disk
+
+
+def test_P10_zeros_sit_at_nz_minus_half():
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    from p10_zero_positions import bp_skyrmion, step, zero_radii
+    from s1_skyrmion_vortices import proj
+    R, Q, r = 9, 1, -0.3; L = 8*R
+    n, X, Y = bp_skyrmion(L, R, Q)
+    e = proj(np.broadcast_to(np.sqrt(-r/2)*np.array([1.0, 0, 0]), n.shape).copy(), n)
+    for t in range(4000): e = step(e, n, r)
+    z = zero_radii(e, n, X, Y); rad = np.mean([q[0] for q in z])
+    nz = (rad**2 - R**2)/(rad**2 + R**2)
+    assert len(z) == 2 and abs(nz + 0.5) < 0.06                                   # London prediction n_z = -1/(2Q)
