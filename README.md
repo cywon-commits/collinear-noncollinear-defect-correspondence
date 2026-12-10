@@ -4,6 +4,8 @@
 
 연구 계획서(단계별 결론, 예측식, 근거 등급): https://claude.ai/artifact/RRTe7CnhAV6Q9tNXsFXDhC
 
+자기장 아래의 전이(고원 ↔ Y/V, 표의 둘째 행, P4, P5, P11, P12)는 동반 논문으로 나눴다. 그 자료는 [plateau-junction-half-vortex](https://github.com/cywon-commits/plateau-junction-half-vortex)에서 이어 간다. 이 저장소의 해당 코드와 자료는 커밋 `ed2992e` 시점 그대로 남긴다.
+
 ## 핵심 주장
 
 1. 공선–비공선 연속 전이에서 스커미온 수 Q는 비공선 성분의 소용돌이 2Q개를 강제하고, 역방향의 결과는 소용돌이 배치가 아니라 공선 축의 스커미온 수가 정한다.
