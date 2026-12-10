@@ -40,9 +40,11 @@
 | P15 | 축 기울기 문턱 (ρ₃−ρ₁)/ρ₂ = [π/2 ln(R/a)]², 즉 g = 1 바로 위 | [증명] | 스핀 모형: g = 1.15–1.20 (R = 11.6), 1.10–1.15 (R = 23.7) | — |
 | P16 | 4차 강성 A = −(2π/3)(K − 27J₂)/√3 | [증명] | J₂ = 0: −1.9; J₂ = 0.12 (g = 0.3): +2.0 | — |
 
+| P17 | E(R) = E_stab(R) + 2πQρ_e ln R: 캔팅 질서가 스커미온을 수축시키고 kR₀²/4 < 2πQρ_e 이면 붕괴 | [수치확인] | 유효 이론(n, e 자유): R = 16.1, 14.7, 13.2 (λ = 0, 0.03, 0.06), λ ≥ 0.15 붕괴; 접힘 예측 λ_c = 0.097 | fig8 |
+
 P13 (크기 선택 R* = √(A/πρ_e))은 스핀 모형 시험에서 확인되지 않았다: g = 0.56, J₂ = 0.075 에서 스커미온이 붕괴한다.
 
-유도는 `notes/analytic-derivations.md`, 세 결합 모형의 계수는 `notes/three-coupling-model.md` 에 있다. 범위: n 을 고정한 준정적 계산. 범위 밖(후속): n 이 움직이는 왕복 동역학, 유한온도 전환율, SO(3) 대칭에서 스커미온을 안정화하는 방법.
+유도는 `notes/analytic-derivations.md`, 세 결합 모형의 계수는 `notes/three-coupling-model.md` 에 있다. 범위: 준정적 계산. n 은 크기만 느린 좌표로 갖는 BP 무늬로 다룬다(`notes/pinned-n-justification.md`). 범위 밖(후속): n 이 움직이는 왕복 동역학, 유한온도 전환율, SO(3) 대칭에서 스커미온을 안정화하는 방법.
 
 ## 폴더
 
@@ -98,6 +100,12 @@ python ../scripts/m4_energy_vs_radius_canted.py 0.56 0.0 4,6,8,11,15   # 공면 
 python ../scripts/m5_zeros_in_spin_model.py     # 스핀 모형에서 e 의 소용돌이 위치
 python ../scripts/p8_asymmetric_and_zeros.py    # 비대칭 팽이의 킨크 에너지, 준뉴턴 최소화로 본 소용돌이 위치
 python ../scripts/y_junction_large.py 192       # 두 배 큰 계의 Y 접합 (s2_Yuni_L192.pkl)
+gcc -O3 -march=native -o /tmp/relax_ne ../src/relax_ne.c -lm && gcc -O3 -march=native -o /tmp/relax3c ../src/relax3c.c -lm
+python ../scripts/n2_backreaction.py            # n 과 e 모두 자유인 유효 이론: 수축과 붕괴 (약 5분)
+python ../scripts/n2_backreaction.py 0.5,0.2 16 600000
+python ../scripts/n2_backreaction.py pinned 9.6 300000
+python ../scripts/n1_free_collapse.py confined  # 스핀 모형, 테두리만 고정
+python ../figures/fig8.py                       # fig8
 ```
 
 `scripts/s3_slow_sweep.py` 는 K 를 천천히 바꾸는 시도이며, DMI 줄무늬 불안정 때문에 스커미온이 유지되지 않는다 (기록용).
