@@ -1,0 +1,12 @@
+14:from s1_skyrmion_vortices import vorticity, plaquette_flux
+46:    core = n[..., 2] < 0; R = np.sqrt(core.sum()/np.pi); Q = plaquette_flux(n).sum()/(4*np.pi)
+round a=  0 w= 10  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  11.363
+round a=  0 w= 14  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  12.709
+round a=  0 w= 20  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  14.310
+round a=  0 w= 28  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  16.006
+strip a=  8 w= 10  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  11.193
+strip a= 16 w= 10  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  11.182
+strip a= 28 w= 10  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  11.182
+strip a= 40 w= 10  Q=-1.000  zeros=2 (sum w=-2)  E_e/rho_e=  11.197
+
+[exited with code 0]
