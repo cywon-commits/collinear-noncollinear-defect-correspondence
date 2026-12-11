@@ -3,3 +3,6 @@ up rho_e=1.000  R= 33.74  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.126  |e|^2 core/b
 up rho_e=1.100  R= 32.55  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.230  |e|^2 core/bulk=0.972  (6 x 9000 t)
 up rho_e=1.200  R= 31.21  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.209  |e|^2 core/bulk=0.971  (6 x 9000 t)
 up rho_e=1.350  R= 29.10  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.107  |e|^2 core/bulk=0.970  (6 x 9000 t)
+up rho_e=1.500  R= 26.05  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.322  |e|^2 core/bulk=0.964  (6 x 9000 t)
+up rho_e=1.700  R= 17.08  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.261  |e|^2 core/bulk=0.932  (6 x 9000 t)
+up rho_e=2.000  R=  0.00  Q=+0.000  zeros=0 (sum w=+0)  n_z=+nan  |e|^2 core/bulk=nan  (2 x 9000 t)
