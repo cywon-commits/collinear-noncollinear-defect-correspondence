@@ -1,0 +1,5 @@
+up rho_e=0.300  R= 22.96  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.293  |e|^2 core/bulk=0.894  (2 x 9000 t)
+up rho_e=0.340  R= 21.44  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.345  |e|^2 core/bulk=0.883  (5 x 9000 t)
+up rho_e=0.380  R= 19.54  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.366  |e|^2 core/bulk=0.866  (5 x 9000 t)
+up rho_e=0.420  R= 17.11  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.305  |e|^2 core/bulk=0.838  (6 x 9000 t)
+up rho_e=0.460  R=  0.00  Q=-0.000  zeros=0 (sum w=+0)  n_z=+nan  |e|^2 core/bulk=nan  (6 x 9000 t)

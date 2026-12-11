@@ -1,4 +1,5 @@
-"""Collapse condition for a skyrmion stabilised by DMI and easy-axis anisotropy when the canting order grows.
+"""Note: the strip-out DMI of this model is D_c = 4 sqrt(A K_u)/pi with A = rho_n/2, i.e. (4/pi) sqrt(K_u/2) for rho_n = 1.
+Collapse condition for a skyrmion stabilised by DMI and easy-axis anisotropy when the canting order grows.
 Both n and the canting field are dynamic; the rim is the uniform state (n = +z, e = e0 x).
 rho_n = 1 is fixed and rho_e = K|r|/(2u) is varied through u at fixed xi_e (the e-sector energy scales exactly as 1/u).
 Collective-coordinate prediction:  E(R) = -4 pi D R + 2 pi D R^2/R0 + rho_e F(R),  F(R) -> 2 pi ln R for R >> xi_e,
@@ -26,8 +27,9 @@ def relax(n, m, D, Ku, u, steps, free_n=True, free_m=True, sgn=1.0, Dm=0.0):
     with open(f"n3_in_{tag}.bin", "wb") as f:
         for arr in (n, m): f.write(np.ascontiguousarray(arr, np.float64).tobytes())
         for arr in (inside, ~rim & free_n, ~rim & free_m): f.write(arr.astype(np.uint8).tobytes())
-    # explicit step: the e.n penalty gives n a stiff mode Lam*|e|^2 = Lam*|r|/2u, so dt*(8K + Lam*|e|^2) < 2 is needed
-    dt = min(0.15, 1.6/(8*K + Lam*(-r/(2*u)))); steps = int(round(steps*0.15/dt))     # same physical time per call
+    # explicit step: the penalty (Lam/2)(n.e)^2 couples the tilts of n and e; the staggered mode in which n tilts towards e and
+    # e towards n has curvature 8*max(K, rho_n) + Lam*(1 + |e|^2), so dt*(8 + Lam*(1 + |e|^2)) < 2 is needed (|e|^2 = |r|/2u)
+    dt = min(0.15, 1.6/(8*max(K, 1.0) + Lam*(1 + (-r/(2*u))))); steps = int(round(steps*0.15/dt))     # same physical time per call
     subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, sgn*D, Ku, K, r, u, Lam, dt, steps, steps, Dm)], check=True)
     s = np.fromfile(f"n3_out_{tag}.bin").reshape(-1, 2, L, L, 3)[-1]; os.remove(f"n3_in_{tag}.bin"); os.remove(f"n3_out_{tag}.bin")
     return s[0], s[1]

@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+data/n3_in_*.bin
+data/n3_out_*.bin
