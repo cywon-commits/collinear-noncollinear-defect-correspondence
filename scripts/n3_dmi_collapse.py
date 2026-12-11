@@ -4,14 +4,14 @@ rho_n = 1 is fixed and rho_e = K|r|/(2u) is varied through u at fixed xi_e (the 
 Collective-coordinate prediction:  E(R) = -4 pi D R + 2 pi D R^2/R0 + rho_e F(R),  F(R) -> 2 pi ln R for R >> xi_e,
 fold of the large-radius branch at rho_e = D R0/2.
 Needs: gcc -O3 -march=native -o /tmp/relax_dmi ../src/relax_dmi.c -lm.  Run from data/.
-modes:  R0 D Ku | pinned D Ku | sweep D Ku up R0   (environment: LAMS = comma list of rho_e, TAG = file suffix,
+modes:  R0 D Ku | pinned D Ku | sweep D Ku up R0   (environment: LAMS = comma list of rho_e, TAG = file suffix, LSIZE = lattice size, R_INIT = starting radius in R0 mode,
 DMR = D_m/D, the DMI on the canting field in units of D; default 0)"""
 import os, sys, subprocess; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 import numpy as np, pickle
 DMR = float(os.environ.get("DMR", "0")); CHI = float(os.environ.get("CHI", "0"))   # CHI: angle of the bulk canting direction about z
 EB = np.array([np.cos(CHI), np.sin(CHI), 0.0])
 from s1_skyrmion_vortices import vorticity, plaquette_flux
-L = 128; K, r, Lam = 1.0, -0.06, 4.0; RHO_REF = 0.03                      # rho_e at u = 1
+L = int(os.environ.get('LSIZE', '128')); K, r, Lam = 1.0, -0.06, 4.0; RHO_REF = 0.03                      # rho_e at u = 1
 x = np.arange(L) - (L-1)/2; X, Y = np.meshgrid(x, x, indexing="xy"); rho = np.hypot(X, Y)
 inside = np.ones((L, L), bool); rim = (np.abs(X) > L/2 - 3) | (np.abs(Y) > L/2 - 3)
 
@@ -26,7 +26,9 @@ def relax(n, m, D, Ku, u, steps, free_n=True, free_m=True, sgn=1.0, Dm=0.0):
     with open(f"n3_in_{tag}.bin", "wb") as f:
         for arr in (n, m): f.write(np.ascontiguousarray(arr, np.float64).tobytes())
         for arr in (inside, ~rim & free_n, ~rim & free_m): f.write(arr.astype(np.uint8).tobytes())
-    subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, sgn*D, Ku, K, r, u, Lam, 0.15, steps, steps, Dm)], check=True)
+    # explicit step: the e.n penalty gives n a stiff mode Lam*|e|^2 = Lam*|r|/2u, so dt*(8K + Lam*|e|^2) < 2 is needed
+    dt = min(0.15, 1.6/(8*K + Lam*(-r/(2*u)))); steps = int(round(steps*0.15/dt))     # same physical time per call
+    subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, sgn*D, Ku, K, r, u, Lam, dt, steps, steps, Dm)], check=True)
     s = np.fromfile(f"n3_out_{tag}.bin").reshape(-1, 2, L, L, 3)[-1]; os.remove(f"n3_in_{tag}.bin"); os.remove(f"n3_out_{tag}.bin")
     return s[0], s[1]
 
@@ -52,7 +54,7 @@ if __name__ == "__main__":
     mode, D, Ku = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
     if mode == "R0":                                                       # skyrmion without canting order
         for sgn in (1.0,):
-            n = bp(10.0)
+            n = bp(float(os.environ.get('R_INIT', '10')))
             for k in range(6):
                 n, _ = relax(n, np.zeros_like(n), D, Ku, 1.0, 60000, free_m=False, sgn=sgn); R, Q = measure(n, np.zeros_like(n) + [1e-9, 0, 0])[:2]
                 print(f"sign {sgn:+.0f}  t={(k+1)*9000}  R={R:.3f}  Q={Q:+.3f}", flush=True)
@@ -67,11 +69,14 @@ if __name__ == "__main__":
         if os.environ.get("LAMS"): lams = [float(v) for v in os.environ["LAMS"].split(",")]      # optional grid and file tag
         if sys.argv[4] == "down": lams = lams[::-1]
         R0 = float(sys.argv[5]); n = bp(R0 if sys.argv[4] == "up" else float(sys.argv[6])); m = None; out = []
+        if os.environ.get("START"):                                   # continue from a saved state (n, m, lam)
+            st = np.load(os.environ["START"]); n, m, uprev = st["n"], st["m"], RHO_REF/float(st["lam"])
         for lam in lams:
             u = RHO_REF/lam; m = m_init(n, u) + 0.002*np.random.default_rng(0).normal(size=n.shape) if m is None else m*np.sqrt(uprev/u); uprev = u
             for k in range(6):
                 Rold = measure(n, m)[0]; n, m = relax(n, m, D, Ku, u, 60000, Dm=DMR*D); q = measure(n, m)
                 if abs(q[0] - Rold) < 0.01 and k > 0: break
             out.append((lam,) + q + (e_energy(n, m, u, DMR*D),)); print(f"{sys.argv[4]} rho_e={lam:.3f}  R={q[0]:6.2f}  Q={q[1]:+.3f}  zeros={q[2]} (sum w={q[3]:+d})  n_z={q[4]:+.3f}  |e|^2 core/bulk={q[5]:.3f}  ({k+1} x 9000 t)", flush=True)
+            if os.environ.get("SAVE"): np.savez_compressed(f"n3_state{os.environ.get('TAG', '')}_{lam:g}.npz", n=n, m=m, lam=lam)
             if q[0] == 0 and sys.argv[4] == "up": break
         pickle.dump(np.array(out, float), open(f"n3_sweep_{sys.argv[4]}{os.environ.get('TAG', '')}.pkl", "wb"))
