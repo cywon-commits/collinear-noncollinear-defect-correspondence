@@ -26,6 +26,7 @@ The two field-induced transitions (half-integer vortices at Z3 junctions, meron 
 | 5 | Lifetime of the skyrmion | (a) R vs rho_e for D/D_c = 0.67-1.00 (collapse at (0.34-0.39) D R0), (b) shrinking pressure phi(R/xi_e), (c) elongated skyrmion near strip-out: meron end caps, one zero each; canting energy of strips vs length | fig9, fig12, n7, n8 | redraw |
 | S3 | Delayed collapse under a finite ramp, exponent 0.56 | - | fig13 | supplement |
 | S4 | Thermal activation: sine-Gordon boundary value on a finite disk | - | fig11 | supplement |
+| S5 | Collapse rule from measured ingredients: restoring pressure P(R) at fixed area, canting load λ(R) rigid and relaxed | - | fig14 | supplement |
 | S1 | Skyrmion -> bimeron with Q conserved under in-plane anisotropy | - | fig3 | supplement |
 | S2 | Spin-model stiffnesses agree with the formulas within 0.1-0.6 % | - | m1 | supplement |
 

@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 data/n3_in_*.bin
 data/n3_out_*.bin
+data/q1_in_*.bin
+data/q1_out_*.bin
+data/n10_*_bare.npz
+data/q1_*.npy
+data/q1_old/*.npy

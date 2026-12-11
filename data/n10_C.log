@@ -1,0 +1,38 @@
+bare Mt/M0=1.100  R= 38.10  H0=-0.000054
+bare Mt/M0=1.050  R= 37.16  H0=-0.000047
+bare Mt/M0=1.000  R= 36.24  H0=-0.000039
+bare Mt/M0=0.950  R= 35.17  H0=-0.000030
+bare Mt/M0=0.900  R= 34.14  H0=-0.000019
+bare Mt/M0=0.850  R= 33.05  H0=-0.000008
+bare Mt/M0=0.800  R= 31.98  H0=+0.000006
+bare Mt/M0=0.750  R= 30.86  H0=+0.000021
+bare Mt/M0=0.700  R= 29.69  H0=+0.000039
+bare Mt/M0=0.650  R= 28.45  H0=+0.000061
+bare Mt/M0=0.600  R= 27.26  H0=+0.000086
+bare Mt/M0=0.550  R= 25.90  H0=+0.000117
+bare Mt/M0=0.500  R= 24.51  H0=+0.000154
+bare Mt/M0=0.450  R= 23.07  H0=+0.000200
+bare Mt/M0=0.400  R= 21.52  H0=+0.000257
+bare Mt/M0=0.350  R= 19.91  H0=+0.000330
+bare Mt/M0=0.300  R= 18.19  H0=+0.000426
+bare Mt/M0=0.250  R= 16.24  H0=+0.000557
+bare Mt/M0=0.208  R= 14.60  H0=+0.000711
+bare Mt/M0=0.165  R= 12.71  H0=+0.000930
+bare Mt/M0=0.122  R= 10.69  H0=+0.001267
+bare Mt/M0=0.080  R=  8.21  H0=+0.001850
+R= 38.10  rho_e=0.440  F_rigid= 19.7380  lam_relaxed= 4.1911  (2 pi = 6.283)  R with canting= 38.10  P=-0.9812
+R= 36.24  rho_e=0.440  F_rigid= 19.4511  lam_relaxed= 4.1273  (2 pi = 6.283)  R with canting= 36.19  P=-0.6402
+R= 34.14  rho_e=0.440  F_rigid= 19.1396  lam_relaxed= 4.0812  (2 pi = 6.283)  R with canting= 34.16  P=-0.2872
+R= 31.98  rho_e=0.440  F_rigid= 18.7952  lam_relaxed= 4.0883  (2 pi = 6.283)  R with canting= 32.03  P=0.0732
+R= 29.69  rho_e=0.440  F_rigid= 18.4060  lam_relaxed= 4.1420  (2 pi = 6.283)  R with canting= 29.78  P=0.4440
+R= 27.26  rho_e=0.440  F_rigid= 17.9542  lam_relaxed= 4.2442  (2 pi = 6.283)  R with canting= 27.25  P=0.8268
+R= 24.51  rho_e=0.440  F_rigid= 17.4109  lam_relaxed= 4.3540  (2 pi = 6.283)  R with canting= 24.47  P=1.2083
+R= 21.52  rho_e=0.440  F_rigid= 16.7267  lam_relaxed= 4.5199  (2 pi = 6.283)  R with canting= 21.43  P=1.5882
+R= 18.19  rho_e=0.440  F_rigid= 15.8052  lam_relaxed= 4.7373  (2 pi = 6.283)  R with canting= 18.05  P=1.9470
+R= 14.60  rho_e=0.440  F_rigid= 14.5536  lam_relaxed= 4.9846  (2 pi = 6.283)  R with canting= 14.38  P=2.2167
+R= 10.69  rho_e=0.440  F_rigid= 12.6230  lam_relaxed= 5.4657  (2 pi = 6.283)  R with canting= 10.29  P=2.3503
+
+C: lam_rigid(R) = R dF/dR on the bare profiles: [5.879 5.499 5.253 5.261 5.283 5.212 5.211 5.413 5.663 6.109 5.279]
+C: P/lam(R) = [-0.234 -0.155 -0.07   0.018  0.107  0.195  0.278  0.351  0.411  0.445
+  0.43 ]  at R = [38.1 36.2 34.1 32.  29.7 27.3 24.5 21.5 18.2 14.6 10.7]
+C: predicted rho_e,c = max P/lam = 0.445;  /(D R0) = 0.344

@@ -13,6 +13,8 @@ DMR = float(os.environ.get("DMR", "0")); CHI = float(os.environ.get("CHI", "0"))
 EB = np.array([np.cos(CHI), np.sin(CHI), 0.0])
 from s1_skyrmion_vortices import vorticity, plaquette_flux
 L = int(os.environ.get('LSIZE', '128')); K, r, Lam = 1.0, -0.06, 4.0; RHO_REF = 0.03                      # rho_e at u = 1
+if os.environ.get("XI"):                                   # canting correlation length xi_e = sqrt(K/|r|) (default 4.08)
+    r = -K/float(os.environ["XI"])**2; RHO_REF = -r/2
 x = np.arange(L) - (L-1)/2; X, Y = np.meshgrid(x, x, indexing="xy"); rho = np.hypot(X, Y)
 inside = np.ones((L, L), bool); rim = (np.abs(X) > L/2 - 3) | (np.abs(Y) > L/2 - 3)
 
@@ -21,7 +23,7 @@ def bp(R, ell=None):
     g = np.maximum(rho, 1e-9)/R*(1.0 if ell is None else np.exp((rho - R)/ell)); a = g*g; rr = np.maximum(rho, 1e-9)
     return np.stack([2*g/(1+a)*X/rr, 2*g/(1+a)*Y/rr, (a-1)/(a+1)], -1)
 
-def relax(n, m, D, Ku, u, steps, free_n=True, free_m=True, sgn=1.0, Dm=0.0):
+def relax(n, m, D, Ku, u, steps, free_n=True, free_m=True, sgn=1.0, Dm=0.0, H=0.0):
     n = n.copy(); m = m.copy(); n[rim] = [0, 0, 1.0]; m[rim] = (np.sqrt(-r/(2*u)) if free_m else 0.0)*EB
     tag = os.getpid()
     with open(f"n3_in_{tag}.bin", "wb") as f:
@@ -30,9 +32,24 @@ def relax(n, m, D, Ku, u, steps, free_n=True, free_m=True, sgn=1.0, Dm=0.0):
     # explicit step: the penalty (Lam/2)(n.e)^2 couples the tilts of n and e; the staggered mode in which n tilts towards e and
     # e towards n has curvature 8*max(K, rho_n) + Lam*(1 + |e|^2), so dt*(8 + Lam*(1 + |e|^2)) < 2 is needed (|e|^2 = |r|/2u)
     dt = min(0.15, 1.6/(8*max(K, 1.0) + Lam*(1 + (-r/(2*u))))); steps = int(round(steps*0.15/dt))     # same physical time per call
-    subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, sgn*D, Ku, K, r, u, Lam, dt, steps, steps, Dm)], check=True)
+    subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, sgn*D, Ku, K, r, u, Lam, dt, steps, steps, Dm, H)], check=True, stdout=subprocess.DEVNULL)
     s = np.fromfile(f"n3_out_{tag}.bin").reshape(-1, 2, L, L, 3)[-1]; os.remove(f"n3_in_{tag}.bin"); os.remove(f"n3_out_{tag}.bin")
     return s[0], s[1]
+
+def relax_c(n, m, D, Ku, u, steps, Mt, kap, free_m=True, Dm=0.0, free_n=True):
+    """relax with the area constraint (kap/2)(M - Mt)^2, M = sum (1 - n_z); returns n, m and the final effective field
+    H = kap (M - Mt) = -dE/dM of the unconstrained energy at that M."""
+    n = n.copy(); m = m.copy(); n[rim] = [0, 0, 1.0]; m[rim] = (np.sqrt(-r/(2*u)) if free_m else 0.0)*EB
+    tag = os.getpid()
+    with open(f"n3_in_{tag}.bin", "wb") as f:
+        for arr in (n, m): f.write(np.ascontiguousarray(arr, np.float64).tobytes())
+        for arr in (inside, ~rim & free_n, ~rim & free_m): f.write(arr.astype(np.uint8).tobytes())
+    dt = min(0.15, 1.6/(8*max(K, 1.0) + Lam*(1 + (-r/(2*u))))); steps = int(round(steps*0.15/dt))
+    assert kap*inside.sum()*dt < 1.0, "area constraint too stiff for the explicit step"
+    out = subprocess.run(["/tmp/relax_dmi", f"n3_in_{tag}.bin", f"n3_out_{tag}.bin"] + [str(v) for v in (L, 1.0, D, Ku, K, r, u, Lam, dt, steps, steps, Dm, 0.0, Mt, kap)],
+                         check=True, capture_output=True, text=True)
+    s = np.fromfile(f"n3_out_{tag}.bin").reshape(-1, 2, L, L, 3)[-1]; os.remove(f"n3_in_{tag}.bin"); os.remove(f"n3_out_{tag}.bin")
+    return s[0], s[1], float(out.stdout.split()[0])
 
 def dm_energy(f):
     """sum_<ij> (z x d).(f_i x f_j) on the square lattice (bonds along +y = axis 0 and +x = axis 1)."""
