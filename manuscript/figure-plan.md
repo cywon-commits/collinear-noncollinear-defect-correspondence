@@ -23,7 +23,9 @@ The two field-induced transitions (half-integer vortices at Z3 junctions, meron 
 | 2 | A skyrmion makes two same-sign vortices, distinguished from a thermal vortex-antivortex pair by n | (a) Q = 1 canting field and two zeros, (b) Q = 2 with four zeros, (c) vortex-antivortex pair on uniform n | fig1, fig5 | rearrange |
 | 3 | Positions and energy of the zeros | (a) n_z at zeros vs R/xi_e (effective model, spin model, D_m = +-D), (b) E_e vs ln R with slope 2 pi Q rho_e | fig7a, fig7b, fig10, m4/m5 | redraw |
 | 4 | Reversibility threshold and barrier | (a) tilt threshold vs ln(R/a), (b) kink energies (symmetric, asymmetric) vs prediction, (c) spin-model threshold in g | fig6, fig7c, p8 | redraw |
-| 5 | Lifetime of the skyrmion | (a) R vs rho_e (rim-confined, DMI sets A and B, D_m = +D), (b) shrinking pressure phi(R/xi_e), (c) condition D R0/rho_n to survive to 120 deg vs g | fig8, fig9, fig10 | redraw |
+| 5 | Lifetime of the skyrmion | (a) R vs rho_e for D/D_c = 0.67-1.00 (collapse at (0.34-0.39) D R0), (b) shrinking pressure phi(R/xi_e), (c) elongated skyrmion near strip-out: meron end caps, one zero each; canting energy of strips vs length | fig9, fig12, n7, n8 | redraw |
+| S3 | Delayed collapse under a finite ramp, exponent 0.56 | - | fig13 | supplement |
+| S4 | Thermal activation: sine-Gordon boundary value on a finite disk | - | fig11 | supplement |
 | S1 | Skyrmion -> bimeron with Q conserved under in-plane anisotropy | - | fig3 | supplement |
 | S2 | Spin-model stiffnesses agree with the formulas within 0.1-0.6 % | - | m1 | supplement |
 
