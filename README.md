@@ -42,6 +42,7 @@
 
 | P17 | E(R) = E_stab(R) + 2πQρ_e ln R: 캔팅 질서가 스커미온을 수축시키고 kR₀²/4 < 2πQρ_e 이면 붕괴 | [수치확인] | 유효 이론(n, e 자유): R = 16.1, 14.7, 13.2 (λ = 0, 0.03, 0.06), λ ≥ 0.15 붕괴; 접힘 예측 λ_c = 0.097 | fig8 |
 | P18 | DMI + 이방성 안정화: ρ_e,c ≈ 0.39 D R₀ 에서 붕괴 (조화 규칙 D R₀/2 보다 낮음: 비조화 안정화와 작은 R 에서 줄어든 수축 압력) | [수치확인] | A: R₀ = 11.6, 0.135 < ρ_e,c < 0.140; B: R₀ = 16.7, 0.21 < ρ_e,c < 0.22; 붕괴 직전까지 영점 둘 (Σw = 2Q) | fig9 |
+| P19 | 캔팅장에도 DMI (D_m = +D, 물리적 부호): 붕괴가 ρ_e,c ≈ 0.44 D R₀ 로 늦어짐. D_m = −D 는 변화 없음. 영점 개수는 유지, 위치는 D_m 에 따라 이동 (P10 은 D_m = 0 의 결과) | [수치확인] | 계산 A: 붕괴 0.150–0.155 (+D), 0.135–0.140 (0, −D); R = 12 고정 무늬에서 n_z = −0.27, −0.41, −0.54 | fig10 |
 
 P13 (크기 선택 R* = √(A/πρ_e))은 스핀 모형 시험에서 확인되지 않았다: g = 0.56, J₂ = 0.075 에서 스커미온이 붕괴한다.
 
@@ -110,6 +111,8 @@ python ../figures/fig8.py                       # fig8
 gcc -O3 -march=native -o /tmp/relax_dmi ../src/relax_dmi.c -lm
 # DMI + 이방성 안정화의 붕괴 조건: 명령은 notes/dmi-anisotropy-collapse.md 끝에 있다
 python ../figures/fig9.py                       # fig9
+# 캔팅장의 DMI: 명령은 notes/dmi-on-canting-field.md 끝에 있다
+python ../figures/fig10.py                      # fig10
 ```
 
 `scripts/s3_slow_sweep.py` 는 K 를 천천히 바꾸는 시도이며, DMI 줄무늬 불안정 때문에 스커미온이 유지되지 않는다 (기록용).

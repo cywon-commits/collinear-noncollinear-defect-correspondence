@@ -18,7 +18,7 @@ def E_n(n):
 Rs = np.arange(1.5, 16.01, 0.25); En = []
 for R in Rs:
     o = minimize_scalar(lambda l: E_n(bp(R, l)), bounds=(2, 80), method="bounded"); En.append(o.fun)
-En = np.array(En); P = pickle.load(open("n3_pinned_F.pkl", "rb")); F = CubicSpline(P[:, 0], P[:, 1])(Rs)
+En = np.array(En); FTAG = os.environ.get("FTAG", ""); P = pickle.load(open(f"n3_pinned_F{FTAG}.pkl", "rb")); F = CubicSpline(P[:, 0], P[:, 1])(Rs)
 i0 = En.argmin(); print(f"ansatz: R0 = {Rs[i0]:.2f}   E_n(R0) - 4 pi = {En[i0] - 4*np.pi:.3f}   (relaxed skyrmion: R0 = {R0_RELAXED})")
 print("F'(R) R / 2 pi (1 = logarithmic law):", " ".join(f"R={R:g}:{np.gradient(F, Rs)[np.argmin(abs(Rs - R))]*R/(2*np.pi):.2f}" for R in (3, 5, 8, 12, 15)))
 S = np.concatenate([pickle.load(open(f, "rb")) for f in SWEEPS]); out = []
@@ -30,4 +30,4 @@ P = -Rs*np.gradient(En, Rs); m = Rs < Rs[i0]
 print(f"pressure rule max_R(-R E_n')/2pi = {P[m].max()/(2*np.pi):.3f} at R = {Rs[m][P[m].argmax()]:.2f};  harmonic rule D R0/2 = {D*R0_RELAXED/2:.3f} (relaxed R0)")
 print(f"fold of the large-radius branch: rho_e = {fold[0]:.3f} at R = {fold[1]:.2f}  (R/R0 = {fold[1]/Rs[i0]:.2f});  asymptotic rule D R0/2 = {D*Rs[i0]/2:.3f}")
 for row in S: print(f"rho_e={row[0]:.3f}   relaxed R = {row[1]:5.2f}   collective coordinate R = {out[np.argmin(abs(out[:, 0] - row[0])), 1]:5.2f}")
-pickle.dump(dict(Rs=Rs, En=En, F=F, branch=out), open(f"n3_collective_{D:g}.pkl", "wb"))
+pickle.dump(dict(Rs=Rs, En=En, F=F, branch=out), open(f"n3_collective_{D:g}{FTAG}.pkl", "wb"))
