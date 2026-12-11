@@ -1,0 +1,9 @@
+up rho_e=0.300  R= 22.96  Q=-1.000  zeros=2 (sum w=-2)  n_z=-0.295  |e|^2 core/bulk=0.894  (6 x 9000 t)
+Traceback (most recent call last):
+  File "/home/claude/collinear-noncollinear-defect-correspondence/data/../scripts/n3_dmi_collapse.py", line 77, in <module>
+    Rold = measure(n, m)[0]; n, m = relax(n, m, D, Ku, u, 60000, Dm=DMR*D); q = measure(n, m)
+                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/collinear-noncollinear-defect-correspondence/data/../scripts/n3_dmi_collapse.py", line 32, in relax
+    s = np.fromfile(f"n3_out_{tag}.bin").reshape(-1, 2, L, L, 3)[-1]; os.remove(f"n3_in_{tag}.bin"); os.remove(f"n3_out_{tag}.bin")
+        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'n3_out_1108.bin'
