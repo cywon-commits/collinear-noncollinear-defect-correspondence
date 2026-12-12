@@ -27,6 +27,7 @@ The two field-induced transitions (half-integer vortices at Z3 junctions, meron 
 | S3 | Delayed collapse under a finite ramp, exponent 0.56 | - | fig13 | supplement |
 | S4 | Thermal activation: sine-Gordon boundary value on a finite disk | - | fig11 | supplement |
 | S5 | Collapse rule from measured ingredients: restoring pressure P(R) at fixed area, canting load λ(R) rigid and relaxed | - | fig14 | supplement |
+| S6 | Peierls barrier of one canting zero against ξ_e: spin model (A-sublattice pinning, |G₁| = 4π/3) and square-lattice effective theory | - | fig15 | supplement |
 | S1 | Skyrmion -> bimeron with Q conserved under in-plane anisotropy | - | fig3 | supplement |
 | S2 | Spin-model stiffnesses agree with the formulas within 0.1-0.6 % | - | m1 | supplement |
 
