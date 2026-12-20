@@ -20,11 +20,11 @@ Each entry gives: what was read, whether it supports the draft's claim, and what
 
 ## Read only in part
 
+- Kawamura–Miyashita 1984: first page (print supplied by the user). The abstract states that the order-parameter space is SO(3), that homotopy gives a point defect with a two-valued topological number, and that a "vorticity function" is introduced. This is the draft's claim; supported.
+- Mineev–Volovik 1978: first page (print supplied by the user). The introduction describes solitons as textures whose order-parameter space is restricted far away (dipole interaction or field) and unrestricted inside, and which can end on a singular line or a hedgehog. The abstract itself says "conventional homotopic groups"; the words "relative homotopy" do not appear on this page (Volovik–Zhang 2020, ref. 34, attribute the relative-homotopy classification to it). The draft now describes the paper by what the page shows and no longer says "relative homotopy" for it.
 - Mermin–Ho 1976, Anderson–Toulouse 1977: first pages (PDFs from the user). Their use in the draft also matches how Volovik–Zhang, Zhang and Zarzuela cite them.
 
 ## Not reached; supported only through citing papers
 
-- Mineev–Volovik 1978 (PRB 18, 3197): paywalled. Volovik–Zhang cite it (ref. 34) as the origin of relative homotopy groups for a hierarchy of scales (spin–orbit example), which is how the draft uses it.
-- Kawamura–Miyashita 1984: ℤ₂ vortices in the triangular Heisenberg AF, as cited by Osorio and Hirosawa.
 - Belavin–Polyakov 1975: E = 4πJS² for Q = 1, as cited by Ivanov–Zaspel and others.
 - Bogdanov–Hubert 1994: D_c = 4√(AK)/π is the helicoid threshold (as derived in other papers); the 1994 paper is about stable vortex (skyrmion) states, so the draft now cites it for isolated skyrmions, not for the formula itself.
