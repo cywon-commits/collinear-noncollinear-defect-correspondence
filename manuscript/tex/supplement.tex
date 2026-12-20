@@ -1,0 +1,150 @@
+\input{preamble}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thesection}{S\arabic{section}}
+\begin{document}
+
+\title{Supplemental Material: Topological defect correspondence across a collinear-to-noncollinear transition}
+\author{Changyeon Won}
+\affiliation{Department of Physics, Kyung Hee University, Seoul, Republic of Korea}
+\date{\today}
+\begin{abstract}
+This supplement gives the stiffness check of the three-coupling model and the perpendicular-axis identity (Sec.~S1), the derivations behind the count, positions and energy of the canting zeros (Sec.~S2), the tilt threshold and the barrier (Sec.~S3), the collective-coordinate treatment of the collapse and its checks (Secs.~S4--S6), the Peierls barrier of a canting zero (Sec.~S7), and the thermal activation of the core flip (Sec.~S8). Lengths are in lattice spacings and energies in units of the stiffness named in each section.
+\end{abstract}
+\maketitle
+
+\section{Stiffnesses of the three-coupling model}
+
+\textit{Formulas.} A rigid twist of the ground state by a small angle $q\,x$ about a spin-space axis $\hat a$ changes the energy by $\tfrac12\rho_a q^2$ per unit area with
+\begin{equation}
+\rho_a=\mathrm{Tr}\,T-T_{aa},\qquad T_{ab}=-\frac{1}{A}\sum_{\langle ij\rangle}J_{ij}\,x_{ij}^2\,S_i^aS_j^b ,
+\end{equation}
+because $\mathbf{S}_i\cdot R_{\hat a}(qx_{ij})\mathbf{S}_j=\mathbf{S}_i\cdot\mathbf{S}_j-\tfrac12q^2x_{ij}^2[\mathbf{S}_i\cdot\mathbf{S}_j-S_i^aS_j^a]+O(q^4)$ after the linear term cancels in the ground state. For a coplanar state the spins have no component along the plane normal (axis 2), $T_{22}=0$, hence
+\begin{equation}
+\rho_2=T_{11}+T_{33}=\rho_3+\rho_1 ,
+\end{equation}
+the perpendicular-axis theorem. Writing the frame energy as $\tfrac12\sum_a\rho_a\Omega_a^2$ with $|\nabla\n|^2=\Omega_1^2+\Omega_2^2$ ($\n$ along axis 3) and $|\nabla\hat{\e}|^2=\Omega_2^2+\Omega_3^2$ ($\hat{\e}$ along axis 1), the identity gives $\tfrac12\rho_1|\nabla\n|^2+\tfrac12\rho_3|\nabla\hat{\e}|^2$ exactly, the form from which Eq.~(15) of the main text follows.
+
+\textit{Check.} Table~\ref{tab:rho} compares Eq.~(3) of the main text with the lattice energy of a state twisted at $q=0.02$ (bulk sites of a disk of 60 sites across). The agreement is 0.05--0.6\,\%, limited by the $O(q^2)$ lattice correction.
+
+\begin{table}[h]
+\caption{Stiffnesses of the three-coupling model in units of $J$: lattice energy of a twisted state (first number) and formula (second number).}
+\label{tab:rho}
+\begin{tabular}{cccc}
+\hline\hline
+$g$ & $\rho_1$ & $\rho_2$ & $\rho_3$\\
+\hline
+0.3 & 0.9810, 0.9815 & 0.9810, 0.9815 & 0, 0\\
+0.6 & 0.7212, 0.7217 & 0.8240, 0.8275 & 0.1059, 0.1058\\
+0.8 & 0.5409, 0.5413 & 0.8180, 0.8227 & 0.2816, 0.2815\\
+1.0 & 0.4327, 0.4330 & 0.8610, 0.8660 & 0.4333, 0.4330\\
+1.3 & 0.3329, 0.3331 & 0.9674, 0.9726 & 0.6399, 0.6395\\
+\hline\hline
+\end{tabular}
+\end{table}
+
+\section{Canting field on a skyrmion}
+
+\textit{Identity.} For a holomorphic map $w=(z/R)^Q$ (Belavin--Polyakov skyrmion) the pulled-back connection has curvature $b=\n\cdot(\partial_x\n\times\partial_y\n)\ge0$ and total flux $2\pi\cdot2Q$, since the tangent bundle of $S^2$ has Euler number 2. Then
+\begin{equation}
+\int|D_\mu\psi|^2d^2x=4\int|D_{\bar z}\psi|^2d^2x+\int b\,|\psi|^2d^2x .
+\end{equation}
+The lowest level, $D_{\bar z}\psi=0$, is the space of holomorphic sections: polynomials of degree at most $2Q$, complex dimension $2Q+1$, each with exactly $2Q$ zeros. For $Q=1$ conformal invariance maps the problem to tangent vector fields on the unit sphere; the operator is the Bochner Laplacian with eigenvalues $l(l+1)-1$, $l\ge1$, and the lowest modes are $\e=\mathbf{a}-(\mathbf{a}\cdot\n)\n+\n\times\mathbf{b}$, whose zeros for $\mathbf{b}=0$ are the two points $\n=\pm\hat{\mathbf a}$.
+
+\textit{Shift of the local threshold.} The gradient term of the three-component field, $(\kappa/2)|\partial\e|^2$, is its covariant part plus $(\kappa/2)(\e\cdot\partial_\mu\n)^2$, which for a holomorphic map equals $(\kappa/2)\,b\,|\e|^2$. In the lowest level the mass term is therefore $r+\kappa b(x)$; at the center of a $Q=1$ BP skyrmion $b=4/R^2$.
+
+\textit{Positions.} Within the lowest level the Abrikosov ratio $\langle|\psi|^4\rangle/\langle|\psi|^2\rangle^2$ on the sphere decreases monotonically from $9/5$ to $6/5$ as the angle between the two zeros grows from 0 to $180^\circ$: the quartic term pushes them apart. In the London limit $|\psi|=e_0$ the zeros are a two-dimensional Coulomb gas with the skyrmion density $b$ as a background of total charge $-2Q$. For a regular $2Q$-gon on a ring where the skyrmion has polar component $n_z$, force balance reads
+\begin{equation}
+\frac{2Q-1}{2}=Q\,(1+n_z)\quad\Rightarrow\quad n_z=-\frac{1}{2Q}.
+\end{equation}
+
+\textit{Energy.} Each zero is a vortex of stiffness $\rhoe$ screened beyond the skyrmion radius, which gives Eq.~(7) of the main text, $dE_e/d\ln R=2\pi Q\rhoe$.
+
+\section{Tilt threshold and barrier}
+
+\textit{Linear stability.} On a vortex winding $N$ times about $\n$ ($\Omega_3=N/r$), the tilt $\nu=n_x+in_y$ has the quadratic energy $F_2=\tfrac12\rhon|\partial\nu|^2-\tfrac12\rhoe\,\bm\Omega_3\cdot\mathrm{Im}(\bar\nu\partial\nu)$. With $\nu=f(r)e^{im\phi}$ this is $\tfrac12\rhon[f'^2+c_mf^2/r^2]$, $c_m=m(m-N\lambda)$. For $m=1$, $N=1$ and $\lambda>1$ the potential $-(\lambda-1)/r^2$ is attractive; in $s=\ln r$ the zero mode is $f=\cos[\sqrt{\lambda-1}\,(s-\ln a)]$ for a free core at $r=a$, and it first fits a fixed rim at $r=R_f$ when $\sqrt{\lambda-1}\,\ln(R_f/a)=\pi/2$. The uniform tilt ($m=0$) decays at the rate $j_{01}^2/R_b^2$ for any $\lambda$; the measured rates give $R_b=10.7$, 22.8, 38.8 for disks of radius 12, 24, 40, i.e., the inner radius $R_f=R-1.5$ of the fixed rim, which is the radius used in Eq.~(9) of the main text.
+
+\textit{Barrier.} For the frame $R_z(\phi)R_y(\beta(r))$ the energy in $s=\ln r$ is $E[\beta]=\pi\rhon\int ds\,[\beta_s^2+(1-\lambda)\sin^2\beta]$. The kink $\beta\colon0\to\pi$ has energy $4\pi\rhon\sqrt{1-\lambda}$ wherever it sits; on a disk with the kink at $r_0$, core cutoff $r_c$ and radius $R_d$ the truncated value is
+\begin{equation}
+\Delta E=2\pi\rhon\sqrt{1-\lambda}\left[\tanh\!\left(\sqrt{1-\lambda}\ln\frac{R_d}{r_0}\right)+\tanh\!\left(\sqrt{1-\lambda}\ln\frac{r_0}{r_c}\right)\right],
+\end{equation}
+used with $r_c=0.5$ for the solid line of Fig.~4(c). For the asymmetric top $\rhon\to\rho_2$ and $1-\lambda\to(\rho_1-\rho_3)/\rho_2=1-\lambda_{\rm eff}$ with $\lambda_{\rm eff}=2\rho_3/\rho_2$.
+
+\section{Collective coordinate and free relaxation}
+
+With a stabilizing energy $E_{\rm stab}(R)$ and the canting energy $\rhoe F(R)$, the stationary radius obeys $-RE_{\rm stab}'=\rhoe RF'$; the large-radius solution ends in a fold where the left side, the restoring pressure, is maximal relative to the load. For $E_{\rm stab}=\tfrac12k(R-R_0)^2$ and $F=2\pi Q\ln R$ the fold is at $R_0/2$ and $\rho_{e,c}=kR_0^2/8\pi Q$. Figure~\ref{fig:S1} tests the assumption that $\n$ stays close to a BP texture by relaxing both fields.
+
+\begin{figure}
+\includegraphics[width=\columnwidth]{\supfigdir/fig8_backreaction.png}
+\caption{Is a pinned $\n$ controlled? Effective theory with both fields free, skyrmion confined by its rim ($R_0=16$, $\xie=2$). (a) Equilibrium radius against $\lambda=\rhoe/\rhon$ with the collective-coordinate prediction $E(R)=\tfrac12k(R-R_0)^2+2\pi\rhoe\ln R$. (b) $n_z$ at the zeros and the deviation of $\n$ from a Belavin--Polyakov profile.}
+\label{fig:S1}
+\end{figure}
+
+\section{Restoring pressure and canting load at fixed size}
+
+The size is held by an area constraint $(k_M/2)(M-M_t)^2$ with $M=\sum(1-n_z)$, which also stabilizes the branch that a field cannot hold. At each $M_t$ the constraint field $H=k_M(M-M_t)$ equals $-dE/dM$ of the remaining energy. Without canting this gives the restoring pressure $P(R)=RH_0\,dM/dR$ (checked against finite differences of $E_{\rm stab}$); with canting stiffness $\rhoe$ the load is $R\,(H_0-H_\rho)\,dM/dR$, and the load per unit $\rhoe$ is $\Lambda(R)$. The collapse point is $\rho_{e,c}=\max_RP/\Lambda$ (Fig.~\ref{fig:S2}).
+
+\begin{figure*}
+\includegraphics[width=0.9\textwidth]{\supfigdir/fig14_pressure_and_load.png}
+\caption{The collapse rule with measured ingredients. (a) Restoring pressure $P(R)=-R\,dE_{\rm stab}/dR$ of the bare DMI and anisotropy skyrmion at fixed size, in units of the collective-coordinate maximum $\pi DR_0$. (b) Canting load per unit $\rhoe$ at fixed size in units of the BP value $2\pi$ (filled: $\n$ and $\e$ relaxed together at $\rhoe$ near the collapse value; open: $\n$ frozen at the bare profile). Sets A, B, C, M are $D/D_c=0.67$, 0.76, 0.89, 0.95.}
+\label{fig:S2}
+\end{figure*}
+
+\section{Delayed collapse under a finite ramp}
+
+For $D/D_c=0.89$, $\rhoe$ is raised from 0.42 in steps of 0.005 with a relaxation time $T_{\rm step}$ per step (rate $0.005/T_{\rm step}$). The collapse point shifts upward with the rate (Fig.~\ref{fig:S3}); the fit $\rho_{\rm coll}=\rho_c+a\,\mathrm{rate}^{\beta}$ to the four rates gives $\rho_c=0.442$, the static value quoted in the main text, and $\beta\approx0.56$. With four points and three parameters the exponent is indicative only; a saddle-node bifurcation with a linear ramp would give $2/3$.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{\supfigdir/fig13_ramp_delay.png}
+\caption{Delayed collapse under a finite ramp of the canting stiffness ($D/D_c=0.89$): collapse point against ramp rate with the fit $\rho_{\rm coll}=\rho_c+a\,\mathrm{rate}^\beta$.}
+\label{fig:S3}
+\end{figure}
+
+\section{Peierls barrier of a canting zero}
+
+\textit{Spin model.} One zero is prepared on a disk of the three-coupling model and the minimum-energy path between two equivalent minima one $A$--$A$ period apart is found with the string method~\cite{E2007}. The minimum has the zero on an $A$ site and the saddle on the $B$--$C$ bond midpoint. \textit{Effective theory.} On the square lattice the barrier is the energy of the bond-midpoint saddle minus that of the plaquette-centered minimum. Table~\ref{tab:peierls} and Fig.~\ref{fig:S4} give the results; both sets follow $\Delta E_P/\rhoe=A\exp(-\kappa_P|G_1|\xie)$ with $|G_1|=4\pi/3$, $\kappa_P=1.0$ (spin model) and $|G_1|=2\pi$, $\kappa_P=1.3$ (square lattice).
+
+\begin{table}[h]
+\caption{Peierls barrier of one canting zero, $\Delta E_P/\rhoe$. For the spin model $\xie^2=g/[2(2g-1)]$.}
+\label{tab:peierls}
+\begin{tabular}{ccc@{\hspace{2em}}cc}
+\hline\hline
+\multicolumn{3}{c}{spin model} & \multicolumn{2}{c}{square lattice}\\
+$g$ & $\xie$ & $\Delta E_P/\rhoe$ & $\xie$ & $\Delta E_P/\rhoe$\\
+\hline
+1.0 & 0.707 & 0.356 & 0.5 & 0.124\\
+0.8 & 0.816 & 0.277 & 0.7 & 0.0669\\
+0.7 & 0.935 & 0.171 & 0.9 & 0.0239\\
+0.6 & 1.225 & 0.0421 & 1.2 & 0.00266\\
+0.55 & 1.658 & $\lesssim0.005$ & 1.6 & $8.2\times10^{-5}$\\
+ & & & 2.0 & $3.9\times10^{-6}$\\
+\hline\hline
+\end{tabular}
+\end{table}
+
+\textit{Depinning condition.} A zero hopping by one $A$--$A$ period $\sqrt3$ against a sinusoidal barrier feels a maximal force $F_P=\pi\Delta E_P/\sqrt3$. Shrinking the skyrmion by $\delta R$ releases $(2\pi\rhoe-P)\,\delta R/R$ and moves both zeros by about $\delta R$, so collapse requires $2\pi\rhoe-P\gtrsim2RF_P$, i.e., $\lambda\gtrsim\lambda_c+RF_P/(\pi\rhon)$.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{\supfigdir/fig15_peierls.png}
+\caption{Peierls barrier of one canting zero against $\xie$: three-coupling spin model (hop between neighboring $A$ sites, pinning lattice the $A$ sublattice, $|G_1|=4\pi/3$) and effective theory on the square lattice ($|G_1|=2\pi$). Lines: fits $\Delta E_P/\rhoe=A\exp(-\kappa_P|G_1|\xie)$.}
+\label{fig:S4}
+\end{figure}
+
+\section{Thermal activation of the core flip}
+
+The symmetric-top frame model ($\rhon=1$, stiffness $\lambda$ about $\n$) on a disk of radius 20 with the rim fixed to $R_z(\phi)$ is evolved with overdamped Langevin dynamics (time step 0.05, $4\times10^5$ steps). The probability that the core ($r<2.5$) has $n_z<0$ follows an Arrhenius law, whose slope is the activation energy (Fig.~\ref{fig:S5}). The prediction is
+\begin{equation}
+E_a=\pi\rhon\min_\beta\int_{\ln r_c}^{\ln R}\left[\beta_s^2+(1-\lambda)\sin^2\beta\right]ds,
+\end{equation}
+with $\beta(r_c)=\pi/2$ and $\beta(R)=0$; it tends to the kink energy only for $\sqrt{1-\lambda}\,\ln(R/r_c)\gg1$.
+
+\begin{figure*}
+\includegraphics[width=0.9\textwidth]{\supfigdir/fig11_langevin_activation.png}
+\caption{Thermal activation of the core flip of a $2\pi$ vortex about $\n$ (frame model, $\rhon=1$, disk radius 20). (a) $\ln P(\text{core }n_z<0)$ against $1/T$ for three $\lambda$, with linear fits. (b) Activation energy against $\lambda$: Langevin (points), sine-Gordon boundary-value problem on the disk (band $r_c=1$ to 1.5), size-independent kink $4\pi\sqrt{1-\lambda}$ (dashed).}
+\label{fig:S5}
+\end{figure*}
+
+\fallbackbibstyle
+\bibliography{refs}
+\end{document}

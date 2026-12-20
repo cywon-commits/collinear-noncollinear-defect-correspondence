@@ -1,0 +1,112 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Kawamura and Miyashita(1984)]{KawamuraMiyashita1984}
+H.~Kawamura and S.~Miyashita.
+\newblock \emph{J. Phys. Soc. Jpn.}, 53:\penalty0 4138, 1984.
+\newblock \doi{10.1143/JPSJ.53.4138}.
+
+\bibitem[Dombre and Read(1989)]{DombreRead1989}
+T.~Dombre and N.~Read.
+\newblock \emph{Phys. Rev. B}, 39:\penalty0 6797, 1989.
+\newblock \doi{10.1103/PhysRevB.39.6797}.
+
+\bibitem[Azaria et~al.(1992{\natexlab{a}})Azaria, Delamotte, and
+  Mouhanna]{Azaria1992b}
+P.~Azaria, B.~Delamotte, and D.~Mouhanna.
+\newblock \emph{Phys. Rev. Lett.}, 68:\penalty0 1762, 1992{\natexlab{a}}.
+\newblock \doi{10.1103/PhysRevLett.68.1762}.
+
+\bibitem[Volovik and Zhang(2020)]{VolovikZhang2020}
+G.~E. Volovik and K.~Zhang.
+\newblock \emph{Phys. Rev. Research}, 2:\penalty0 023263, 2020.
+\newblock \doi{10.1103/PhysRevResearch.2.023263}.
+
+\bibitem[Zhang(2021)]{Zhang2021}
+K.~Zhang, 2021.
+\newblock arXiv:2107.01023.
+
+\bibitem[Mineyev and Volovik(1978)]{MineevVolovik1978}
+V.~P. Mineyev and G.~E. Volovik.
+\newblock \emph{Phys. Rev. B}, 18:\penalty0 3197, 1978.
+\newblock \doi{10.1103/PhysRevB.18.3197}.
+
+\bibitem[Wang et~al.(2024)Wang, Liu, and Lu]{WangLiuLu2024}
+Y.-Q. Wang, C.~Liu, and Y.-M. Lu.
+\newblock \emph{Phys. Rev. B}, 109:\penalty0 195165, 2024.
+\newblock \doi{10.1103/PhysRevB.109.195165}.
+
+\bibitem[Osorio et~al.(2019)Osorio, Sturla, Rosales, and Cabra]{Osorio2019}
+S.~A. Osorio, M.~B. Sturla, H.~D. Rosales, and D.~C. Cabra.
+\newblock \emph{Phys. Rev. B}, 100:\penalty0 220404, 2019.
+\newblock \doi{10.1103/PhysRevB.100.220404}.
+
+\bibitem[Hirosawa et~al.(2026)Hirosawa, Mook, and Azhar]{Hirosawa2026}
+T.~Hirosawa, A.~Mook, and M.~Azhar.
+\newblock \emph{Phys. Rev. B}, 113:\penalty0 L020413, 2026.
+\newblock \doi{10.1103/2467-g47w}.
+
+\bibitem[Benny et~al.(2026)Benny, Ghosh, Goerzen, et~al.]{Benny2026}
+M.~Benny, M.~Ghosh, M.~A. Goerzen, et~al., 2026.
+\newblock arXiv:2602.03487.
+
+\bibitem[sup()]{supp}
+See Supplemental Material at [URL to be inserted by publisher] for the
+  stiffness check, derivations, and Figs.~S1--S5; it includes
+  Ref.~\cite{E2007}.
+
+\bibitem[Azaria et~al.(1992{\natexlab{b}})Azaria, Delamotte, Jolicoeur, and
+  Mouhanna]{Azaria1992a}
+P.~Azaria, B.~Delamotte, T.~Jolicoeur, and D.~Mouhanna.
+\newblock \emph{Phys. Rev. B}, 45:\penalty0 12612, 1992{\natexlab{b}}.
+\newblock \doi{10.1103/PhysRevB.45.12612}.
+
+\bibitem[Stephan and Southern(2000)]{StephanSouthern2000}
+W.~Stephan and B.~W. Southern.
+\newblock \emph{Phys. Rev. B}, 61:\penalty0 11514, 2000.
+\newblock \doi{10.1103/PhysRevB.61.11514}.
+
+\bibitem[Mermin and Ho(1976)]{MerminHo1976}
+N.~D. Mermin and T.-L. Ho.
+\newblock \emph{Phys. Rev. Lett.}, 36:\penalty0 594, 1976.
+\newblock \doi{10.1103/PhysRevLett.36.594}.
+
+\bibitem[Zarzuela et~al.(2019)Zarzuela, Ochoa, and Tserkovnyak]{Zarzuela2019}
+R.~Zarzuela, H.~Ochoa, and Y.~Tserkovnyak.
+\newblock \emph{Phys. Rev. B}, 100:\penalty0 054426, 2019.
+\newblock \doi{10.1103/PhysRevB.100.054426}.
+
+\bibitem[Anderson and Toulouse(1977)]{AndersonToulouse1977}
+P.~W. Anderson and G.~Toulouse.
+\newblock \emph{Phys. Rev. Lett.}, 38:\penalty0 508, 1977.
+\newblock \doi{10.1103/PhysRevLett.38.508}.
+
+\bibitem[Belavin and Polyakov(1975)]{BelavinPolyakov1975}
+A.~A. Belavin and A.~M. Polyakov.
+\newblock \emph{JETP Lett.}, 22:\penalty0 245, 1975.
+
+\bibitem[Rybakov et~al.(2025)Rybakov, Eriksson, and Kiselev]{Rybakov2025}
+F.~N. Rybakov, O.~Eriksson, and N.~S. Kiselev.
+\newblock \emph{Phys. Rev. B}, 111:\penalty0 134417, 2025.
+\newblock \doi{10.1103/PhysRevB.111.134417}.
+
+\bibitem[Bogdanov and Hubert(1994)]{BogdanovHubert1994}
+A.~N. Bogdanov and A.~Hubert.
+\newblock \emph{J. Magn. Magn. Mater.}, 138:\penalty0 255, 1994.
+\newblock \doi{10.1016/0304-8853(94)90046-9}.
+
+\bibitem[Tan et~al.(2024)Tan, Jani, H{\"o}gen, et~al.]{Tan2024}
+A.~K.~C. Tan, H.~Jani, M.~H{\"o}gen, et~al.
+\newblock \emph{Nat. Mater.}, 23:\penalty0 205, 2024.
+\newblock \doi{10.1038/s41563-023-01737-4}.
+
+\bibitem[E et~al.(2007)E, Ren, and Vanden-Eijnden]{E2007}
+Weinan E, Weiqing Ren, and Eric Vanden-Eijnden.
+\newblock \emph{J. Chem. Phys.}, 126:\penalty0 164103, 2007.
+\newblock \doi{10.1063/1.2720838}.
+
+\end{thebibliography}

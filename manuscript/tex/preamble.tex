@@ -1,0 +1,34 @@
+% Shared preamble. Uses REVTeX 4.2 (PRB) when it is installed; otherwise falls back to a one-column article
+% layout so that the text can be compiled anywhere. Submit with REVTeX.
+\newif\ifrevtex
+\IfFileExists{revtex4-2.cls}{\revtextrue}{\revtexfalse}
+\ifrevtex
+  \documentclass[aps,prb,twocolumn,superscriptaddress,floatfix,longbibliography]{revtex4-2}
+  \newcommand{\fallbackbibstyle}{}
+\else
+  \documentclass[10pt]{article}
+  \usepackage[margin=1in]{geometry}
+  \usepackage[numbers,sort&compress]{natbib}
+  \makeatletter
+  \newcommand{\affiliation}[1]{\gdef\@affil{#1}}
+  \newcommand{\email}[1]{\gdef\@email{#1}}
+  \gdef\@affil{}\gdef\@email{}
+  \renewcommand{\maketitle}{}
+  \renewenvironment{abstract}{%
+    \begin{center}{\Large\bfseries \@title\par}\vskip 1em {\large \@author\par}\vskip 0.3em
+    {\itshape \@affil\par}\vskip 0.3em {\small \@date\par}\end{center}\vskip 0.5em
+    \begin{quote}\small}{\end{quote}\vskip 1em}
+  \makeatother
+  \newenvironment{acknowledgments}{\paragraph{Acknowledgments.}}{}
+  \newcommand{\fallbackbibstyle}{\bibliographystyle{unsrtnat}}
+\fi
+\usepackage{amsmath,amssymb,graphicx,bm}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newcommand{\n}{\mathbf{n}}
+\newcommand{\e}{\mathbf{e}}
+\newcommand{\rhoe}{\rho_e}
+\newcommand{\rhon}{\rho_n}
+\newcommand{\xie}{\xi_e}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\figdir}{../figures}
+\newcommand{\supfigdir}{../../figures}

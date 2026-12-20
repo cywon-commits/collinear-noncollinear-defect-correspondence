@@ -1,0 +1,215 @@
+\input{preamble}
+\begin{document}
+
+\title{Topological defect correspondence across a collinear-to-noncollinear transition}
+\author{Changyeon Won}
+\email{cywon@khu.ac.kr}
+\affiliation{Department of Physics, Kyung Hee University, Seoul, Republic of Korea}
+\date{\today}
+
+\begin{abstract}
+When a magnet passes continuously from a collinear to a coplanar (canted) state, its order-parameter space changes from the sphere $S^2$ of the collinear axis $\n$ to the rotation group SO(3) of a full spin frame. The two spaces support different defects: skyrmions classified by $\pi_2(S^2)=\ZZ$ on one side, $\ZZ_2$ vortices classified by $\pi_1(\mathrm{SO}(3))$ on the other. We show that for a transition that keeps spin-rotation symmetry the correspondence between them is forced, and we work out its quantitative consequences in an effective theory of $\n$ and the canting field $\e\perp\n$, checked against a three-coupling triangular-lattice model. (i) A skyrmion of charge $Q$ forces exactly $2Q$ same-sign zeros of $\e$, which become $2\pi$ vortices of the coplanar order; their number is fixed by the boundary map of the fibration $S^1\to\mathrm{SO}(3)\to S^2$, while their positions and the energy $2\pi Q\rhoe\ln R$ are set by elasticity. (ii) The vortex about $\n$ stays the stable vortex up to the $120^\circ$ state, where the stiffnesses about the two in-plane axes cross, shifted by a logarithmic correction; the barrier that changes $Q$ is $4\pi\sqrt{\rho_2(\rho_1-\rho_3)}$ and vanishes there. (iii) The canting order exerts a shrinking pressure $2\pi Q\rhoe$ on the skyrmion, which collapses irreversibly when this exceeds the largest restoring pressure the stabilizer can supply; with Dzyaloshinskii--Moriya stabilization this happens at $\rhoe\approx(0.34$--$0.40)\,DR_0$, as the measured restoring pressure and canting load predict. The lattice model obeys the same rule while the canting zeros are wide; deeper in the canted phase a Peierls barrier, enhanced by the three-sublattice structure, pins them and the skyrmion survives. Close to the strip-out point the skyrmion first stretches into a strip whose two meron end caps each carry one canting zero, and collapses later.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Which topological defects a magnet supports is fixed by its order-parameter space. A collinear order is described by the sphere $S^2$ of its axis $\n$; in two dimensions it has no point defects, $\pi_1(S^2)=0$, but carries textures counted by $\pi_2(S^2)=\ZZ$, the skyrmions. A coplanar order is described by the rotation group SO(3) of a full spin frame; it has $\ZZ_2$ vortices, $\pi_1(\mathrm{SO}(3))=\ZZ_2$~\cite{KawamuraMiyashita1984}, and no topologically protected skyrmions, $\pi_2(\mathrm{SO}(3))=0$; its long-wavelength theory is an SO(3) sigma model~\cite{DombreRead1989,Azaria1992b}. We ask what happens to a skyrmion when the order changes continuously from collinear to coplanar, and what becomes of a $\ZZ_2$ vortex on the way back.
+
+The topological answer is the exact sequence of the fibration $H\to G\to G/H$. In superfluid $^3$He the same structure describes composite defects formed in two successive transitions, where skyrmions connect to spin vortices of even winding~\cite{VolovikZhang2020,Zhang2021}; the relative homotopy classification of solitons, textures whose order-parameter space is restricted outside and free inside, goes back to Mineev and Volovik~\cite{MineevVolovik1978}. In the general language of spontaneous symmetry breaking a skyrmion of charge $\nu$ maps to a $4\pi\nu$ flux of the residual U(1), and the $\ZZ_2$ point defect of SO(3) is a $2\pi$ vortex~\cite{WangLiuLu2024}. Here we take this structure into magnets with a continuous collinear-to-coplanar transition and ask what it predicts beyond the count: where the vortices sit, what they cost, when the correspondence can be reversed, and how long the skyrmion survives (Fig.~\ref{fig:concept}).
+
+The closest magnetic work shows that skyrmion lattices of chiral triangular antiferromagnets deform into lattices of $\ZZ_2$-vortex pairs under anisotropic Dzyaloshinskii--Moriya interaction (DMI)~\cite{Osorio2019}; that DMI turns the tetrahedral order into a $\ZZ_2$ vortex crystal at zero field, each vortex changing the total skyrmion number by one half~\cite{Hirosawa2026}; and, from first-principles spin models, that a coplanar three-sublattice ground state of Rh/Co and Pd/Co bilayers on Re(0001) carries metastable skyrmions~\cite{Benny2026}. None of these addresses the forced count, the positions and energy of the vortices, the reversibility threshold, or the lifetime of the skyrmion as the canting order grows.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figdir/fig1_concept.pdf}
+\caption{What maps to what. (a) Canting angle $\theta$ of the three-coupling model against $g=J'/J$: collinear for $g<1/2$ (order-parameter space $S^2$), canted for $g>1/2$ (SO(3)), the $120^\circ$ state at $g=1$. (b) The fibration $S^1\to\mathrm{SO}(3)\to S^2$ and its boundary map $\times2$: a skyrmion of charge $Q$ forces canting winding $\sum w=2Q$, i.e., $2Q$ zeros of $\e$; the number is topological, the positions and energy elastic. (c) Canting field on a skyrmion (color $n_z$, arrows $\e$, circles the zeros, dashed $n_z=-1/2$).}
+\label{fig:concept}
+\end{figure*}
+
+\section{Model and symmetry}
+
+\subsection{Three-coupling model}
+We use
+\begin{equation}
+H = J\sum_{\langle ij\rangle}\left(\mathbf{S}_{A}\cdot\mathbf{S}_{B}+\mathbf{S}_{A}\cdot\mathbf{S}_{C}\right) + J'\sum_{\langle ij\rangle}\mathbf{S}_{B}\cdot\mathbf{S}_{C}
+\end{equation}
+on the $\sqrt3\times\sqrt3$ sublattices of the triangular lattice, with $g=J'/J$. For $g<1/2$ the state is a collinear ferrimagnet ($B\parallel C$, $A$ antiparallel); we define $\n\equiv-\mathbf{S}_A$. For $g>1/2$ the $B$ and $C$ spins cant by $\pm\theta$ about $\n$ with $\cos\theta=1/(2g)$; the $120^\circ$ state is $g=1$. The transition breaks the residual SO(2) about $\n$ with no discrete factor (the coplanar state is fixed by $\n$ and the canting direction), so the order-parameter space changes as $S^2\to\mathrm{SO}(3)$.
+
+\subsection{Effective theory}
+With $\e$ the component of $\mathbf{S}_B-\mathbf{S}_C$ normal to $\n$,
+\begin{equation}
+F=\tfrac12\rhon|\partial\n|^2+\tfrac{\kappa}{2}|D\e|^2+c\,(\e\cdot\partial\n)^2+r|\e|^2+u|\e|^4,
+\label{eq:F}
+\end{equation}
+where $D$ is the covariant derivative on the tangent plane of $\n$. We write $\rhoe=\kappa|\e|^2$, $\lambda=\rhoe/\rhon$, and $\xie=\sqrt{\kappa/|r|}$.
+
+\subsection{Coefficients}
+On the collinear side $\rhon=(2J-J')/\sqrt3$. On the coplanar side the stiffnesses about the canting axis, the plane normal, and $\n$ are
+\begin{equation}
+\rho_1=\sqrt3J'c^2,\quad \rho_2=\frac{J'(2c^2+1)}{\sqrt3},\quad \rho_3=\rhoe=\frac{J'(1-c^2)}{\sqrt3},
+\label{eq:rho}
+\end{equation}
+with $c=\cos\theta$. They agree with twisted-state lattice energies to 0.1--0.6\,\% (Supplemental Material~\cite{supp}, Table~S1). The relation $\rho_2=\rho_1+\rho_3$ is the perpendicular-axis theorem of a planar order (Ref.~\cite{Azaria1992a} with $p_3=0$ of Ref.~\cite{DombreRead1989}; stated for anisotropic coplanar order in Ref.~\cite{StephanSouthern2000}). A small-angle expansion of the energy per unit cell, $E=-6J\cos\theta+3J'\cos2\theta$, gives $\xie^2=g/[2(2g-1)]$ in lattice units.
+
+\section{From skyrmions to vortices}
+
+\subsection{Count}
+The boundary map $\partial\colon\pi_2(S^2)\to\pi_1(S^1)$ of the fibration $S^1\to\mathrm{SO}(3)\to S^2$ is multiplication by 2, the Euler number of $TS^2$. Hence on a skyrmion of charge $Q$ any canting field has total winding
+\begin{equation}
+\sum w = 2Q ,
+\label{eq:count}
+\end{equation}
+and its image in $\pi_1(\mathrm{SO}(3))=\ZZ_2$ is trivial: the $2Q$ zeros are $2\pi$ vortices of the coplanar order that can be unwound only together with the skyrmion. Locally this is the Mermin--Ho relation~\cite{MerminHo1976} (for SO(3) magnets, Ref.~\cite{Zarzuela2019}), and a $4\pi$ vortex of the frame is the coreless texture of Anderson and Toulouse~\cite{AndersonToulouse1977}. A skyrmion of charge 1 or 2 carries two or four zeros of the same sign, whereas a vortex--antivortex pair nucleated on uniform $\n$ carries $\sum w=0$; loops of growing radius show $\sum w$ and $2Q(R)$ agreeing far from the core (Fig.~\ref{fig:pairs}).
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figdir/fig2_pairs.png}
+\caption{A skyrmion forces same-sign zeros; a thermal pair is neutral. Effective theory with $\n$ fixed (compact Belavin--Polyakov-like profile, radius 10) and the canting field relaxed ($r=-0.3$, $80\times80$ sites). Gray scale $|\e|/e_0$, arrows the in-plane part of $\e$, dashed ring $n_z=0$; squares and circles are zeros with winding $w=-1$ and $+1$ about $\n$. (a) $Q=1$: two zeros, $\sum w=-2$. (b) $Q=2$: four zeros, $\sum w=-4$. (c) Vortex--antivortex pair on uniform $\n$ after short relaxation: $\sum w=0$. (d) Winding of the zeros inside a loop of radius $R$ (solid) and twice the skyrmion charge inside it, $2Q(R)$ (dashed), for (a) and (c); scale bar in (a): 10 sites.}
+\label{fig:pairs}
+\end{figure*}
+
+\subsection{Lowest Landau level}
+For a holomorphic (Belavin--Polyakov, BP) texture $\n$~\cite{BelavinPolyakov1975} and $\psi$ the complex representation of $\e$,
+\begin{equation}
+\int|D\psi|^2=4\int|D_{\bar z}\psi|^2+\int b\,|\psi|^2,\quad b=\n\cdot(\partial_x\n\times\partial_y\n)\ge0 .
+\label{eq:LLL}
+\end{equation}
+The lowest level consists of the holomorphic sections, of complex dimension $2Q+1$, with exactly $2Q$ zeros. The local threshold is shifted to $r+\kappa b$, so canting on the skyrmion switches on later than in the bulk ($|r|>4\kappa/R^2$ at the center).
+
+\subsection{Positions}
+In the London limit $R\gg\xie$ the zeros form a two-dimensional Coulomb gas in the neutralizing background $b$; force balance on a regular $2Q$-gon gives
+\begin{equation}
+n_z=-\frac{1}{2Q}
+\end{equation}
+at the zeros (ring radius $R/\sqrt3$ for $Q=1$). Numerically $n_z=-0.600$, $-0.521$, $-0.505$, $-0.494$ for $R=6$, 9, 14, 20 ($Q=1$, $\xie=1.8$) and $-0.267$ for $Q=2$ [Fig.~\ref{fig:zeros}(a)]. The position is elastic, not topological. Writing $\n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ and $\e=|\e|(\cos\chi\,\hat{\bm\theta}+\sin\chi\,\hat{\bm\phi})$, the term $(\e\cdot\partial\n)^2=|\e|^2[\theta'^2\cos^2\chi+(\sin\theta/r)^2\sin^2\chi]$ is independent of the orientation $\chi$ only for $\theta'=\sin\theta/r$, the BP profile. In a thin-walled (DMI) skyrmion it orients $\e$ in the wall and draws the zeros toward it: $n_z\approx-0.15$ to $-0.35$ at the zeros. A DMI acting on the canting field moves them further ($n_z=-0.27$, $-0.41$, $-0.54$ for $D_m=+D$, 0, $-D$ at $R=12$). The count $2Q$ holds in every case.
+
+\subsection{Local form of the count}
+Equation~\eqref{eq:count} also holds piece by piece. In an elongated skyrmion the charge collects in the two curved end caps (the middle third of the long axis carries 21\,\% of $Q$ for a round skyrmion, 13\,\% and 9\,\% at axis ratios 1.8 and 2.2); each cap is a meron with $Q\approx-1/2$, and each carries exactly one zero with $w=-1$. A cap and its zero form a neutral pair, so the canting energy of a long strip does not depend on its length: on rigid stadium-shaped textures with cap radius 10, $E_e/\rhoe=11.19$, 11.18, 11.18, 11.20 for half-lengths 8, 16, 28, 40, while a round skyrmion of the same area as the longest strip costs about 14.4 [Fig.~\ref{fig:zeros}(c)]. This predicts one zero of the canting moment at each end of an elongated skyrmion. Integer invariants for merons, which carry $Q\approx\pm1/2$, in continuous and discrete systems are constructed in Ref.~\cite{Rybakov2025}.
+
+\subsection{Energy}
+The canting energy is
+\begin{equation}
+E_e=2\pi Q\rhoe\ln(R/\xie)+\mathrm{const}.
+\label{eq:Ee}
+\end{equation}
+Measured slopes $dE_e/d\ln R$ are 0.951 for $Q=1$ ($2\pi Q\rhoe=0.942$) and 1.945 for $Q=2$ (1.885); in the spin model at $g=0.56$, 0.436 (0.412) [Fig.~\ref{fig:zeros}(b)].
+
+\subsection{Spin model}
+With the $A$ sublattice pinned to a skyrmion and $B$, $C$ relaxed, we find two same-sign vortices with $n_z=-0.54$ at $g=0.56$ ($\xie\approx1.5$). For $g\ge0.65$, $\xie\approx1$ lattice spacing and the cores pin to the lattice ($n_z=-0.20$). The count holds in every case.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figdir/fig3_zeros.png}
+\caption{Where the zeros sit and what they cost ($\n$ fixed, canting field relaxed). (a) $n_z$ at the zeros against $R/\xie$ for $Q=1$ ($r=-0.3$, $-0.08$) and $Q=2$ ($r=-0.3$), with the London values $-1/2$ and $-1/4$; diamonds: spin model with the $A$ sublattice pinned ($R=11$), $g=0.56$ (filled) and $g=0.65$, 0.8 where the zeros are lattice pinned (open). (b) Canting energy above the uniform state in units of $2\pi\rhoe$ against $\ln R$; lines have slope $Q$. (c) Canting energy of rigid textures against the radius of the circle of equal area: round (grows as $2\pi\ln R$) and stadium-shaped with cap radius 10 and half-length 8--40 (flat): each meron cap and its zero form a neutral pair.}
+\label{fig:zeros}
+\end{figure*}
+
+\section{Reversibility threshold and barrier}
+
+\subsection{Linear stability}
+On a vortex winding $N$ times about $\n$, a tilt $\nu=n_x+in_y=f(r)e^{im\phi}$ has the quadratic energy
+\begin{equation}
+F_2=\tfrac12\rhon\left[f'^2+c_m\frac{f^2}{r^2}\right],\qquad c_m=m(m-N\lambda).
+\end{equation}
+The $m=1$ mode turns attractive for $\lambda>1/N$; with a free core and a fixed rim it becomes unstable at
+\begin{equation}
+\sqrt{\lambda_c-1}\,\ln(R_f/a)=\frac{\pi}{2},
+\label{eq:tilt}
+\end{equation}
+where $R_f$ is the radius of the free disk inside the fixed rim. Numerically $\lambda_c=1.185$, 1.124, 1.101 for $R_f=10.5$, 22.5, 38.5, which fixes $a=0.27$ [Fig.~\ref{fig:threshold}(a),(b)].
+
+\subsection{Asymmetric top}
+In the coplanar phase the softest tilt is about the plane normal, with $F_2=\tfrac12\rho_2\beta'^2+\tfrac12(\rho_1-\rho_3)\beta^2/r^2$. The vortex about $\n$ is stable while $\rho_3<\rho_1$, i.e., $g<1$, and beyond that up to
+\begin{equation}
+\frac{\rho_3-\rho_1}{\rho_2}=\left[\frac{\pi}{2\ln(R_f/a)}\right]^2 .
+\end{equation}
+The zeroth-order statement, that a vortex winds about the axis of smallest stiffness, is consistent with the vorticity-modulus picture of Ref.~\cite{StephanSouthern2000}; the logarithmic window and the barrier below are new. In the spin model the threshold lies between $g=1.15$ and 1.20 ($R_f=10.1$) and between 1.10 and 1.15 ($R_f=22.2$), i.e., $(\rho_3-\rho_1)/\rho_2=0.177$--0.227 and 0.123--0.177, which bracket the predictions 0.188 and 0.127 with the same $a$ [Fig.~\ref{fig:threshold}(b)].
+
+\subsection{Barrier}
+With the frame $R=R_z(\phi)R_y(\beta(r))$ the energy in $s=\ln r$ is of sine-Gordon form, $\pi\rhon\int[\beta_s^2+(1-\lambda)\sin^2\beta]\,ds$. The kink $\beta\colon0\to\pi$ flips $\n$ on a ring, i.e., changes $Q$ by 1, and costs
+\begin{equation}
+\Delta E=4\pi\rhon\sqrt{1-\lambda}
+\end{equation}
+independent of where it sits. In the asymmetric top
+\begin{equation}
+\Delta E=4\pi\sqrt{\rho_2(\rho_1-\rho_3)},
+\label{eq:barrier}
+\end{equation}
+which falls from $4\pi\rhon$ at $g=1/2$ to 0 at $g=1$. Lattice kink energies agree with the disk-truncated form within 1.3\,\% (symmetric) and 1.4\,\% (asymmetric); in units of $\rho_2$ and with $\lambda_{\rm eff}=2\rho_3/\rho_2$ the two collapse onto one curve [Fig.~\ref{fig:threshold}(c)].
+
+\subsection{Same-sign pair from a skyrmion}
+The outer region of a skyrmion is neutral, so each of its two zeros is a local $N=1$ problem with $R_f$ replaced by the pair separation $d$. A tilt about a zero does not change the number of zeros, which is fixed by $Q$; $Q$ can change only through a kink. The resulting threshold is discussed in Sec.~\ref{sec:disc}.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figdir/fig4_threshold.png}
+\caption{When the correspondence can be undone. (a) Growth rate of the axis tilt of a vortex about $\n$ (times $R^2$) against $\lambda=\rhoe/\rhon$, frame model with free core and fixed rim, $R=12$, 24, 40; the vortex stays stable past $\lambda=1$. (b) Threshold depth against $\ln R_f$, with $R_f$ the radius of the free disk: frame model $\lambda_c-1$ (points), spin model $(\rho_3-\rho_1)/\rho_2$ between the last stable and first unstable $g$ (bars), and $[\pi/2\ln(R_f/a)]^2$ with $a=0.27$ fitted to the frame model. (c) Energy of the kink that flips $\n$ on a ring and changes $Q$ by one, lattice disk of radius 160 with the kink at $r_0=12$: symmetric top against $\lambda$ (units of $\rhon$) and three-coupling model against $\lambda_{\rm eff}=2\rho_3/\rho_2$ (units of $\rho_2$); dashed $4\pi\sqrt{1-\lambda}$, solid its truncation to the disk.}
+\label{fig:threshold}
+\end{figure*}
+
+\section{Lifetime of the skyrmion}
+
+\subsection{Shrinking pressure}
+We treat $\n$ as a BP texture whose size $R$ is a slow coordinate; this is controlled for $\lambda\ll1$ (degenerate perturbation theory on the scale-invariant $\n$ sector). Then $E(R)=E_{\rm stab}(R)+\rhoe F(R)$ with $F\to2\pi Q\ln(R/\xie)$, and equilibrium requires $P(R)\equiv-RE_{\rm stab}'=\rhoe RF'$. The large-radius branch disappears at
+\begin{equation}
+\rho_{e,c}=\max_{R<R_0}\frac{P(R)}{2\pi Q\,\varphi(R/\xie)},\qquad \varphi\equiv\frac{RF'}{2\pi Q}.
+\label{eq:rule}
+\end{equation}
+Harmonic stabilization gives $\rho_{e,c}=kR_0^2/8\pi Q$ and collapse at $R_0/2$. Free relaxation of $\n$ and $\e$ confirms the pinned-$\n$ results for $\lambda\le0.06$ (zeros within 0.02, $\n$ within 2\,\% of BP) and the fold predicted at $\lambda_c=0.097$ (Fig.~S1~\cite{supp}).
+
+\subsection{DMI and anisotropy}
+With $E_{\rm stab}$ from interfacial DMI and easy-axis anisotropy acting on $\n$, $R_0/\ell$ ($\ell=1/\sqrt{K_u}$) and $DR_0$ depend only on $D/D_c$, where $D_c=4\sqrt{AK_u}/\pi$ with $A=\rhon/2$ is the threshold at which the uniform state gives way to the helicoid (for isolated DMI skyrmions see Ref.~\cite{BogdanovHubert1994}). For $D/D_c=0.67$, 0.76, 0.89, 0.95 ($R_0/\ell=0.58$, 0.84, 1.6, 2.5) we find
+\begin{equation}
+\frac{\rho_{e,c}}{DR_0}=0.40,\ 0.38,\ 0.34,\ 0.345 .
+\end{equation}
+The zeros persist in number up to collapse [Fig.~\ref{fig:lifetime}(a)].
+
+Both ingredients of Eq.~\eqref{eq:rule} can be measured at fixed size by holding the area $M=\sum(1-n_z)$ with a stiff constraint, whose field equals $-dE/dM$ on either branch (Fig.~S2~\cite{supp}). The restoring pressure peaks at $R/R_0=0.48$, 0.39, 0.33, 0.24 with $P_{\max}/(\pi DR_0)=0.69$, 0.71, 0.58, 0.45, below the value 1 of the parabolic collective coordinate $E_{\rm stab}=-4\pi DR+2\pi DR^2/R_0$, which would give $\rho_{e,c}=DR_0/2$. The canting load per unit $\rhoe$ is close to $2\pi$, $(0.87$--$1.07)\,2\pi$, for the BP-like cores of the two small sets, but only $(0.65$--$0.87)\,2\pi$ and $(0.41$--$0.68)\,2\pi$ for the wide-core sets, because the wall of $\n$ deforms near the zeros; with $\n$ frozen it is $(0.8$--$1.0)\,2\pi$, and the relaxed load grows sublinearly with $\rhoe$. Inserting the measured curves, the rule $\rho_{e,c}=\max P/\Lambda$, with $\Lambda$ the measured load per unit $\rhoe$, gives 0.399, 0.387, 0.344, 0.339 in units of $DR_0$, against $0.402\pm0.029$, $0.379\pm0.009$, $0.342\pm0.005$, $0.345\pm0.012$ from the sweeps [Fig.~\ref{fig:lifetime}(b)]; with the BP load the same rule gives 0.377, 0.375, 0.294, 0.230. The near-constant coefficient is thus $\tfrac12(P_{\max}/\pi DR_0)/(\Lambda/2\pi)$: a weaker restoring pressure and a weaker load, both set by the wall, largely compensate. A shorter $\xie$ makes the load closer to $2\pi$ and the collapse slightly earlier (for $D/D_c=0.76$, $\rho_{e,c}$ lies in $(0.21,0.22]$, $(0.19,0.21]$, $(0.17,0.19]$ for $\xie=4.1$, 2.0, 1.2).
+
+\subsection{History and shape}
+Collapse is a fold of the large-radius branch and removes $Q$ together with both zeros (in SO(3) language a $4\pi$ vortex unwinds), so it cannot be undone by lowering $\rhoe$: whether the same-sign pair exists on the coplanar side depends on the largest $\rhoe$ the system has passed through. Under a finite ramp the collapse is delayed (Fig.~S3~\cite{supp}). Within about 5\,\% of the strip-out point, $\sigma=2\sqrt{2K_u}-\pi D\approx0$, the zeros first stretch the skyrmion along their axis, because the canting energy of a strip with neutral ends does not grow with its length; the canting order keeps narrowing the end caps, the skyrmion rounds up again and collapses later ($\rho_{e,c}=0.345\,DR_0$ at $D/D_c=0.95$, and 1.7--2.0 at $D/D_c=1.00$). It never pinches off: splitting would raise $|Q|$ by one and create two new caps and zeros with no long-range stress to relieve.
+
+\subsection{DMI on the canting field}
+Writing sublattice spins as $a_s\n+b_s\hat{\e}$, the cross term cancels for symmetric canting and $\e$ acquires its own DMI with $D_m/\kappa\approx D/\rhon$ of the same sign. It does not act in the uniform state, only inside the skyrmion. It delays collapse to $0.44\,DR_0$; the opposite sign leaves 0.39 unchanged.
+
+\subsection{Consequence}
+In the coplanar state $\rho_2=\rho_1+\rho_3$ makes the frame energy exactly $(\rho_1/2)|\nabla\n|^2+(\rho_3/2)|\nabla\hat{\e}|^2$, so the effective theory has $\rhon=\rho_1=\sqrt3J'c^2$ and
+\begin{equation}
+\lambda(g)=\frac{\rho_3}{\rho_1}=\frac{4g^2-1}{3},
+\label{eq:lambda}
+\end{equation}
+which is 0.15 at $g=0.6$, 0.42 at 0.75, and 1 at the $120^\circ$ state. A round skyrmion reaches the $120^\circ$ state only if $DR_0/\rhon\gtrsim2.5$--2.9 (2.3 with the canting-field DMI), with $\rhon$ evaluated there; near the strip-out point it elongates instead. Because $\rho_1$ itself falls with $g$, a stabilizer that does not scale with $\rho_1$ moves the skyrmion toward strip-out as $g$ grows.
+
+\subsection{Spin-model check}
+We add interfacial DMI on the $A$--$A$ bonds and easy-axis anisotropy on $A$ (per unit area $D$ and $K_u$ act on $\n$ alone) and scale both with $\rho_1(g)$. The skyrmion of the three-coupling model ($R_0=12.9$, $D/D_c=0.79$) carries two same-sign zeros at every $g$, $\sum w=2Q$, with one zero at $n_z\approx-0.5$. It shrinks as $\lambda$ grows ($R=12.9\to9.6$ between $\lambda=0$ and 0.52) but does not collapse, whereas the continuum rule predicts $\lambda_c\approx0.25$ ($g\approx0.66$). Over the whole sweep the two zeros stay on the same lattice positions and do not move under random kicks of amplitude 0.3; the skyrmion stops shrinking where its wall reaches them. Here $\xie=0.7$--1.7 lattice spacings, and collapse needs both zeros to reach the center, so lattice pinning of the zeros protects the skyrmion.
+
+The pinning is set by symmetry. At the zero $\mathbf{S}_B\parallel\mathbf{S}_C$; an $A$ site carries no canting ($\mathbf{S}_A=-\n$ for any $\e$) and has the full sixfold symmetry, because the exchange $B\leftrightarrow C$ ($\e\to-\e$) is a symmetry. The zero therefore sits on $A$ and hops over the $B$--$C$ bond midpoint, and the pinning lattice is the $A$ sublattice, with $|G_1|=4\pi/3$ instead of $2\pi$. The barrier measured with the string method (Fig.~S4~\cite{supp}) is $\Delta E_P/\rhoe=0.36$, 0.28, 0.17, 0.042 at $\xie=0.71$, 0.82, 0.94, 1.22 and $\lesssim0.005$ at 1.66, against 0.067, 0.024, 0.0027, $8\times10^{-5}$ on the square lattice at $\xie=0.7$, 0.9, 1.2, 1.6. Both follow
+\begin{equation}
+\Delta E_P\approx A\rhoe\exp(-\kappa_P|G_1|\xie)
+\end{equation}
+with $\kappa_P=1.0$ and 1.3. Shrinking by $\delta R$ releases $(2\pi\rhoe-P)\delta R/R$ and moves both zeros, so collapse now needs $\lambda\gtrsim\lambda_c+RF_P/(\pi\rhon)$ with $F_P=\pi\Delta E_P/\sqrt3$; for the run above this requirement grows faster with $g$ than $\lambda$ does and is never met. When instead $DR_0$ is small enough that $\lambda_c$ falls where the barrier is negligible ($D/D_c=0.6$, $R_0=7.9$, predicted $\lambda_c\approx0.06$ at $g\approx0.55$), the lattice skyrmion collapses at $\lambda$ in $(0.055,0.070]$, a coefficient 0.35--0.44 as in the effective theory [Fig.~\ref{fig:lifetime}(c)]. At the strip-out point ($D=D_c$, $R_0=33$) the lattice skyrmion stretches along the axis of its zeros (axis ratio 1.67 at the $120^\circ$ state), and each half carries $Q=0.50\pm0.01$ and one zero, as in the effective theory.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figdir/fig5_lifetime.png}
+\caption{Lifetime of the skyrmion as canting order grows. (a) Radius against $\rhoe/(DR_0)$ for DMI and easy-axis stabilization of $\n$, $D/D_c=0.67$, 0.76, 0.89, 0.95 ($\n$ and $\e$ both relaxed; crosses: collapsed). (b) Collapse coefficient $\rho_{e,c}/(DR_0)$ from the sweeps (bars: last surviving to first collapsed value; the third set from the ramp-rate fit) against $\max P/\Lambda$ with the restoring pressure $P(R)$ measured at fixed area and the canting load $\Lambda(R)$ measured with $\n$ relaxed (filled) or taken as the BP value $2\pi\varphi(R/\xie)$ (open); line: equality. (c) Three-coupling spin model with the stabilizer acting on $\n$ and scaled with $\rho_1(g)$: radius against $\lambda/\lambda_c$, $\lambda=\rhoe/\rho_1$, $\lambda_c$ from the continuum rule. The skyrmion collapses where $\lambda_c$ falls at $g\approx0.55$ and the barrier of the zeros is negligible; with $\lambda_c$ at $g\approx0.66$ the zeros are lattice pinned and it survives to $\lambda=2.1\lambda_c$.}
+\label{fig:lifetime}
+\end{figure*}
+
+\section{Discussion}
+\label{sec:disc}
+
+The same-sign pair inherited from a skyrmion should unwind by tilting at $\lambda_c\approx1+[\pi/2\ln(cd/a)]^2$, with $c$ a number of order one ($\lambda_c\approx1.6$ for $d\approx30$, $a=\xie$). A round DMI skyrmion collapses at $\lambda\approx0.35\,DR_0/\rhon$, so reaching $\lambda_c$ needs $DR_0/\rhon\gtrsim4.5$, which lies inside the strip-out window; the threshold is therefore unlikely to be observable through a skyrmion and remains an estimate.
+
+Fluctuations do not change what is forced ($\sum w=2Q$, the $\ZZ_2$ class) but limit where it can be seen: for $\lambda\lesssim2T/\pi\rhon$ the canting vortices unbind; above that the same-sign pair stays bound and $Q$ switches by thermal activation. The activation energy is the sine-Gordon boundary-value problem $\pi\rhon\min\int[\beta_s^2+(1-\lambda)\sin^2\beta]\,ds$ over $s\in[\ln a,\ln d]$; it tends to the kink energy $4\pi\rhon\sqrt{1-\lambda}$ only when $\ln(d/a)\sqrt{1-\lambda}\gg1$, and to the log-elastic value $\pi\rhon(\pi/2)^2/\ln(d/a)$ as $\lambda\to1$. Overdamped Langevin dynamics of the frame model on a disk of radius 20 gives activation energies 3.61, 2.86, 2.62 at $\lambda=0.8$, 0.9, 0.95, against 3.49, 3.05, 2.82 from the boundary-value problem with a lattice core $r_c=1$ (kink values 5.62, 3.97, 2.81; Fig.~S5~\cite{supp}). In an ordered two-dimensional system ($T\lesssim0.4\rhon$) a measurable rate and the size-independent regime never coincide.
+
+Field-induced transitions (half-integer vortices at $\ZZ_3$ junctions of the 1/3 plateau, meron pairs at the Ising flop) are treated in a companion paper.
+
+On the materials side, first-principles spin models predict skyrmions on a canted three-sublattice ground state in Co-based bilayers on Re(0001)~\cite{Benny2026}; by the count, each carries two zeros of the canting field, where the canted sublattice direction meets the collinear axis, a pattern within reach of spin-polarized scanning tunneling microscopy. Nitrogen-vacancy magnetometry images merons and antimerons of the canted antiferromagnet hematite through the stray field of their weak canted moment, which vanishes at the texture core~\cite{Tan2024}. Both systems break spin-rotation symmetry, so the count applies only where that breaking is weak compared with the exchange; the prediction to test is one zero of the canting moment at each end of an elongated skyrmion and two on a round one.
+
+\begin{acknowledgments}
+[Funding and acknowledgments to be added.]
+\end{acknowledgments}
+
+\textit{Data availability.} The codes and data that produce all figures are available at \url{https://github.com/cywon-commits/collinear-noncollinear-defect-correspondence}.
+
+\fallbackbibstyle
+\bibliography{refs}
+\end{document}

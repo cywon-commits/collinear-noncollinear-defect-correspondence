@@ -41,15 +41,15 @@ def make():
     ax = axs[1]
     Rs = np.array(sorted(lc)); x = np.log(Rs - 1.5); y = np.array([lc[R] - 1 for R in Rs])
     c = (np.pi/(2*np.sqrt(y)) - x).mean(); a = np.exp(-c)
-    xx = np.linspace(2.0, 4.0, 100); ax.plot(xx, (np.pi/(2*(xx + c)))**2, color=GREY, lw=1, label=f"$[\\pi/2\\ln(R/a)]^2$, $a = {a:.2f}$")
+    xx = np.linspace(2.0, 4.0, 100); ax.plot(xx, (np.pi/(2*(xx + c)))**2, color=GREY, lw=1, label=f"$[\\pi/2\\ln(R_f/a)]^2$, $a = {a:.2f}$")
     ax.plot(x, y, "o", color=BLUE, ms=5, label="frame model, $\\lambda_c - 1$")
     for k, (R, g0, g1) in enumerate(SPIN):
         d0, d1 = depth(g0), depth(g1); xs = np.log(R - 1.5)
         ax.plot([xs, xs], [d0, d1], "-", color=PURPLE, lw=2.2, solid_capstyle="butt", label="spin model, $(\\rho_3 - \\rho_1)/\\rho_2$" if k == 0 else None)
         print(f"spin R={R}: depth {d0:.3f}-{d1:.3f}, theory {(np.pi/(2*(xs + c)))**2:.3f}")
     print("frame lambda_c:", {R: round(v, 3) for R, v in lc.items()}, "a =", round(a, 3))
-    ax.set_xlabel("$\\ln R$"); ax.set_ylabel("threshold depth"); ax.set_ylim(0, 0.37); ax.set_xlim(1.95, 4.1)
-    ax.set_title("window closes as $1/\\ln^2 R$", fontsize=9); ax.legend(fontsize=7, loc="upper right", handlelength=1.4, borderaxespad=0.1)
+    ax.set_xlabel("$\\ln R_f$ (free-disk radius)"); ax.set_ylabel("threshold depth"); ax.set_ylim(0, 0.37); ax.set_xlim(1.95, 4.1)
+    ax.set_title("window closes as $1/\\ln^2 R_f$", fontsize=9); ax.legend(fontsize=7, loc="upper right", handlelength=1.4, borderaxespad=0.1)
     letter(ax, "b", dx=-0.3)
 
     ax = axs[2]

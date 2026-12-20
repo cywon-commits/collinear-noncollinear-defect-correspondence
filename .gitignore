@@ -10,3 +10,8 @@ data/q1_*.npy
 data/q1_old/*.npy
 manuscript/figures/.cache/
 manuscript/figures/__pycache__/
+manuscript/tex/*.aux
+manuscript/tex/*.log
+manuscript/tex/*.out
+manuscript/tex/*.blg
+manuscript/tex/*Notes.bib

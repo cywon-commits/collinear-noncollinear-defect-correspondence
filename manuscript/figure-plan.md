@@ -33,3 +33,11 @@ The two field-induced transitions (half-integer vortices at Z3 junctions, meron 
 | S2 | Spin-model stiffnesses agree with the formulas within 0.1-0.6 % | - | m1 | supplement |
 
 Style: double-column width 7.2 in, text 9/8/7 pt (manuscript/figures/_style.py), English labels, categorical colours in fixed order (blue, orange, aqua), no dual axes.
+
+
+## Update 2026-12-20
+
+- Target journal: Physical Review B (regular article). The dynamics work stays a separate paper.
+- Master files: `manuscript/tex/main.tex`, `supplement.tex`, `refs.bib`, `preamble.tex` (REVTeX 4.2 when installed, plain-article fallback otherwise).
+- Fig. 1 restyled with `_style.py` (7.2 in, 9/8/7 pt, bold panel letters). Fig. 4(b) axis is ln R_f, R_f = R - 1.5 the free-disk radius.
+- Supplement numbering in the LaTeX version: Table S1 (stiffness), Fig. S1 = fig8 (free relaxation), S2 = fig14 (pressure and load), S3 = fig13 (ramp), S4 = fig15 (Peierls), S5 = fig11 (Langevin). The bimeron figure (old S1) is not cited and was dropped.
