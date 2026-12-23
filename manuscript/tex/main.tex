@@ -47,7 +47,10 @@ where $D$ is the covariant derivative on the tangent plane of $\n$. We write $\r
 \subsection{Coefficients}
 On the collinear side $\rhon=(2J-J')/\sqrt3$. On the coplanar side the stiffnesses about the canting axis, the plane normal, and $\n$ are
 \begin{equation}
-\rho_1=\sqrt3J'c^2,\quad \rho_2=\frac{J'(2c^2+1)}{\sqrt3},\quad \rho_3=\rhoe=\frac{J'(1-c^2)}{\sqrt3},
+\begin{aligned}
+\rho_1&=\sqrt3J'c^2,\qquad \rho_2=\frac{J'(2c^2+1)}{\sqrt3},\\
+\rho_3&=\rhoe=\frac{J'(1-c^2)}{\sqrt3},
+\end{aligned}
 \label{eq:rho}
 \end{equation}
 with $c=\cos\theta$. They agree with twisted-state lattice energies to 0.1--0.6\,\% (Supplemental Material~\cite{supp}, Table~S1). The relation $\rho_2=\rho_1+\rho_3$ is the perpendicular-axis theorem of a planar order (Ref.~\cite{Azaria1992a} with $p_3=0$ of Ref.~\cite{DombreRead1989}; stated for anisotropic coplanar order in Ref.~\cite{StephanSouthern2000}). A small-angle expansion of the energy per unit cell, $E=-6J\cos\theta+3J'\cos2\theta$, gives $\xie^2=g/[2(2g-1)]$ in lattice units.
@@ -71,7 +74,10 @@ and its image in $\pi_1(\mathrm{SO}(3))=\ZZ_2$ is trivial: the $2Q$ zeros are $2
 \subsection{Lowest Landau level}
 For a holomorphic (Belavin--Polyakov, BP) texture $\n$~\cite{BelavinPolyakov1975} and $\psi$ the complex representation of $\e$,
 \begin{equation}
-\int|D\psi|^2=4\int|D_{\bar z}\psi|^2+\int b\,|\psi|^2,\quad b=\n\cdot(\partial_x\n\times\partial_y\n)\ge0 .
+\begin{aligned}
+\int|D\psi|^2&=4\int|D_{\bar z}\psi|^2+\int b\,|\psi|^2,\\
+b&=\n\cdot(\partial_x\n\times\partial_y\n)\ge0 .
+\end{aligned}
 \label{eq:LLL}
 \end{equation}
 The lowest level consists of the holomorphic sections, of complex dimension $2Q+1$, with exactly $2Q$ zeros. The local threshold is shifted to $r+\kappa b$, so canting on the skyrmion switches on later than in the bulk ($|r|>4\kappa/R^2$ at the center).
@@ -210,6 +216,7 @@ On the materials side, first-principles spin models predict skyrmions on a cante
 
 \textit{Data availability.} The codes and data that produce all figures are available at \url{https://github.com/cywon-commits/collinear-noncollinear-defect-correspondence}.
 
+\nocite{E2007}
 \fallbackbibstyle
 \bibliography{refs}
 \end{document}

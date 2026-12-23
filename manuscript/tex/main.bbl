@@ -1,112 +1,243 @@
-\begin{thebibliography}{21}
-\providecommand{\natexlab}[1]{#1}
-\providecommand{\url}[1]{\texttt{#1}}
-\expandafter\ifx\csname urlstyle\endcsname\relax
-  \providecommand{\doi}[1]{doi: #1}\else
-  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
-
-\bibitem[Kawamura and Miyashita(1984)]{KawamuraMiyashita1984}
-H.~Kawamura and S.~Miyashita.
-\newblock \emph{J. Phys. Soc. Jpn.}, 53:\penalty0 4138, 1984.
-\newblock \doi{10.1143/JPSJ.53.4138}.
-
-\bibitem[Dombre and Read(1989)]{DombreRead1989}
-T.~Dombre and N.~Read.
-\newblock \emph{Phys. Rev. B}, 39:\penalty0 6797, 1989.
-\newblock \doi{10.1103/PhysRevB.39.6797}.
-
-\bibitem[Azaria et~al.(1992{\natexlab{a}})Azaria, Delamotte, and
-  Mouhanna]{Azaria1992b}
-P.~Azaria, B.~Delamotte, and D.~Mouhanna.
-\newblock \emph{Phys. Rev. Lett.}, 68:\penalty0 1762, 1992{\natexlab{a}}.
-\newblock \doi{10.1103/PhysRevLett.68.1762}.
-
-\bibitem[Volovik and Zhang(2020)]{VolovikZhang2020}
-G.~E. Volovik and K.~Zhang.
-\newblock \emph{Phys. Rev. Research}, 2:\penalty0 023263, 2020.
-\newblock \doi{10.1103/PhysRevResearch.2.023263}.
-
-\bibitem[Zhang(2021)]{Zhang2021}
-K.~Zhang, 2021.
-\newblock arXiv:2107.01023.
-
-\bibitem[Mineyev and Volovik(1978)]{MineevVolovik1978}
-V.~P. Mineyev and G.~E. Volovik.
-\newblock \emph{Phys. Rev. B}, 18:\penalty0 3197, 1978.
-\newblock \doi{10.1103/PhysRevB.18.3197}.
-
-\bibitem[Wang et~al.(2024)Wang, Liu, and Lu]{WangLiuLu2024}
-Y.-Q. Wang, C.~Liu, and Y.-M. Lu.
-\newblock \emph{Phys. Rev. B}, 109:\penalty0 195165, 2024.
-\newblock \doi{10.1103/PhysRevB.109.195165}.
-
-\bibitem[Osorio et~al.(2019)Osorio, Sturla, Rosales, and Cabra]{Osorio2019}
-S.~A. Osorio, M.~B. Sturla, H.~D. Rosales, and D.~C. Cabra.
-\newblock \emph{Phys. Rev. B}, 100:\penalty0 220404, 2019.
-\newblock \doi{10.1103/PhysRevB.100.220404}.
-
-\bibitem[Hirosawa et~al.(2026)Hirosawa, Mook, and Azhar]{Hirosawa2026}
-T.~Hirosawa, A.~Mook, and M.~Azhar.
-\newblock \emph{Phys. Rev. B}, 113:\penalty0 L020413, 2026.
-\newblock \doi{10.1103/2467-g47w}.
-
-\bibitem[Benny et~al.(2026)Benny, Ghosh, Goerzen, et~al.]{Benny2026}
-M.~Benny, M.~Ghosh, M.~A. Goerzen, et~al., 2026.
-\newblock arXiv:2602.03487.
-
-\bibitem[sup()]{supp}
-See Supplemental Material at [URL to be inserted by publisher] for the
-  stiffness check, derivations, and Figs.~S1--S5; it includes
-  Ref.~\cite{E2007}.
-
-\bibitem[Azaria et~al.(1992{\natexlab{b}})Azaria, Delamotte, Jolicoeur, and
-  Mouhanna]{Azaria1992a}
-P.~Azaria, B.~Delamotte, T.~Jolicoeur, and D.~Mouhanna.
-\newblock \emph{Phys. Rev. B}, 45:\penalty0 12612, 1992{\natexlab{b}}.
-\newblock \doi{10.1103/PhysRevB.45.12612}.
-
-\bibitem[Stephan and Southern(2000)]{StephanSouthern2000}
-W.~Stephan and B.~W. Southern.
-\newblock \emph{Phys. Rev. B}, 61:\penalty0 11514, 2000.
-\newblock \doi{10.1103/PhysRevB.61.11514}.
-
-\bibitem[Mermin and Ho(1976)]{MerminHo1976}
-N.~D. Mermin and T.-L. Ho.
-\newblock \emph{Phys. Rev. Lett.}, 36:\penalty0 594, 1976.
-\newblock \doi{10.1103/PhysRevLett.36.594}.
-
-\bibitem[Zarzuela et~al.(2019)Zarzuela, Ochoa, and Tserkovnyak]{Zarzuela2019}
-R.~Zarzuela, H.~Ochoa, and Y.~Tserkovnyak.
-\newblock \emph{Phys. Rev. B}, 100:\penalty0 054426, 2019.
-\newblock \doi{10.1103/PhysRevB.100.054426}.
-
-\bibitem[Anderson and Toulouse(1977)]{AndersonToulouse1977}
-P.~W. Anderson and G.~Toulouse.
-\newblock \emph{Phys. Rev. Lett.}, 38:\penalty0 508, 1977.
-\newblock \doi{10.1103/PhysRevLett.38.508}.
-
-\bibitem[Belavin and Polyakov(1975)]{BelavinPolyakov1975}
-A.~A. Belavin and A.~M. Polyakov.
-\newblock \emph{JETP Lett.}, 22:\penalty0 245, 1975.
-
-\bibitem[Rybakov et~al.(2025)Rybakov, Eriksson, and Kiselev]{Rybakov2025}
-F.~N. Rybakov, O.~Eriksson, and N.~S. Kiselev.
-\newblock \emph{Phys. Rev. B}, 111:\penalty0 134417, 2025.
-\newblock \doi{10.1103/PhysRevB.111.134417}.
-
-\bibitem[Bogdanov and Hubert(1994)]{BogdanovHubert1994}
-A.~N. Bogdanov and A.~Hubert.
-\newblock \emph{J. Magn. Magn. Mater.}, 138:\penalty0 255, 1994.
-\newblock \doi{10.1016/0304-8853(94)90046-9}.
-
-\bibitem[Tan et~al.(2024)Tan, Jani, H{\"o}gen, et~al.]{Tan2024}
-A.~K.~C. Tan, H.~Jani, M.~H{\"o}gen, et~al.
-\newblock \emph{Nat. Mater.}, 23:\penalty0 205, 2024.
-\newblock \doi{10.1038/s41563-023-01737-4}.
-
-\bibitem[E et~al.(2007)E, Ren, and Vanden-Eijnden]{E2007}
-Weinan E, Weiqing Ren, and Eric Vanden-Eijnden.
-\newblock \emph{J. Chem. Phys.}, 126:\penalty0 164103, 2007.
-\newblock \doi{10.1063/1.2720838}.
-
-\end{thebibliography}
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{21}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Kawamura}\ and\ \citenamefont
+  {Miyashita}(1984)}]{KawamuraMiyashita1984}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Kawamura}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Miyashita}},\ }\href {https://doi.org/10.1143/JPSJ.53.4138} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Phys. Soc. Jpn.}\ }\textbf {\bibinfo
+  {volume} {53}},\ \bibinfo {pages} {4138} (\bibinfo {year}
+  {1984})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dombre}\ and\ \citenamefont
+  {Read}(1989)}]{DombreRead1989}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Dombre}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Read}},\
+  }\href {https://doi.org/10.1103/PhysRevB.39.6797} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {39}},\
+  \bibinfo {pages} {6797} (\bibinfo {year} {1989})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Azaria}\ \emph
+  {et~al.}(1992{\natexlab{a}})\citenamefont {Azaria}, \citenamefont
+  {Delamotte},\ and\ \citenamefont {Mouhanna}}]{Azaria1992b}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Azaria}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Delamotte}},\
+  and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Mouhanna}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.68.1762} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {68}},\ \bibinfo
+  {pages} {1762} (\bibinfo {year} {1992}{\natexlab{a}})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Volovik}\ and\ \citenamefont
+  {Zhang}(2020)}]{VolovikZhang2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.~E.}\ \bibnamefont
+  {Volovik}}\ and\ \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Zhang}},\ }\href {https://doi.org/10.1103/PhysRevResearch.2.023263}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Research}\ }\textbf
+  {\bibinfo {volume} {2}},\ \bibinfo {pages} {023263} (\bibinfo {year}
+  {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhang}(2021)}]{Zhang2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Zhang}},\ }\href@noop {} {} (\bibinfo {year} {2021}),\ \bibinfo {note}
+  {arXiv:2107.01023},\ \Eprint {https://arxiv.org/abs/2107.01023}
+  {arXiv:2107.01023} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mineyev}\ and\ \citenamefont
+  {Volovik}(1978)}]{MineevVolovik1978}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.~P.}\ \bibnamefont
+  {Mineyev}}\ and\ \bibinfo {author} {\bibfnamefont {G.~E.}\ \bibnamefont
+  {Volovik}},\ }\href {https://doi.org/10.1103/PhysRevB.18.3197} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume}
+  {18}},\ \bibinfo {pages} {3197} (\bibinfo {year} {1978})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Wang}\ \emph {et~al.}(2024)\citenamefont {Wang},
+  \citenamefont {Liu},\ and\ \citenamefont {Lu}}]{WangLiuLu2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.-Q.}\ \bibnamefont
+  {Wang}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Liu}},\ and\
+  \bibinfo {author} {\bibfnamefont {Y.-M.}\ \bibnamefont {Lu}},\ }\href
+  {https://doi.org/10.1103/PhysRevB.109.195165} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {109}},\ \bibinfo
+  {pages} {195165} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Osorio}\ \emph {et~al.}(2019)\citenamefont {Osorio},
+  \citenamefont {Sturla}, \citenamefont {Rosales},\ and\ \citenamefont
+  {Cabra}}]{Osorio2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Osorio}}, \bibinfo {author} {\bibfnamefont {M.~B.}\ \bibnamefont {Sturla}},
+  \bibinfo {author} {\bibfnamefont {H.~D.}\ \bibnamefont {Rosales}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.~C.}\ \bibnamefont {Cabra}},\ }\href
+  {https://doi.org/10.1103/PhysRevB.100.220404} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {100}},\ \bibinfo
+  {pages} {220404} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hirosawa}\ \emph {et~al.}(2026)\citenamefont
+  {Hirosawa}, \citenamefont {Mook},\ and\ \citenamefont
+  {Azhar}}]{Hirosawa2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Hirosawa}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Mook}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Azhar}},\ }\href
+  {https://doi.org/10.1103/2467-g47w} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {113}},\ \bibinfo
+  {pages} {L020413} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Benny}\ \emph {et~al.}(2026)\citenamefont {Benny},
+  \citenamefont {Ghosh}, \citenamefont {Goerzen} \emph {et~al.}}]{Benny2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Benny}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ghosh}},
+  \bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont {Goerzen}}, \emph
+  {et~al.},\ }\href@noop {} {} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {arXiv:2602.03487},\ \Eprint {https://arxiv.org/abs/2602.03487}
+  {arXiv:2602.03487} \BibitemShut {NoStop}%
+\bibitem [{sup()}]{supp}%
+  \BibitemOpen
+  \href@noop {} {}\bibinfo {note} {See Supplemental Material at [URL to be
+  inserted by publisher] for the stiffness check, derivations, and
+  Figs.~S1--S5; it includes Ref.~\cite{E2007}.}\BibitemShut {Stop}%
+\bibitem [{\citenamefont {Azaria}\ \emph
+  {et~al.}(1992{\natexlab{b}})\citenamefont {Azaria}, \citenamefont
+  {Delamotte}, \citenamefont {Jolicoeur},\ and\ \citenamefont
+  {Mouhanna}}]{Azaria1992a}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Azaria}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Delamotte}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Jolicoeur}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Mouhanna}},\ }\href
+  {https://doi.org/10.1103/PhysRevB.45.12612} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {45}},\ \bibinfo
+  {pages} {12612} (\bibinfo {year} {1992}{\natexlab{b}})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Stephan}\ and\ \citenamefont
+  {Southern}(2000)}]{StephanSouthern2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Stephan}}\ and\ \bibinfo {author} {\bibfnamefont {B.~W.}\ \bibnamefont
+  {Southern}},\ }\href {https://doi.org/10.1103/PhysRevB.61.11514} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume}
+  {61}},\ \bibinfo {pages} {11514} (\bibinfo {year} {2000})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mermin}\ and\ \citenamefont
+  {Ho}(1976)}]{MerminHo1976}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~D.}\ \bibnamefont
+  {Mermin}}\ and\ \bibinfo {author} {\bibfnamefont {T.-L.}\ \bibnamefont
+  {Ho}},\ }\href {https://doi.org/10.1103/PhysRevLett.36.594} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {36}},\ \bibinfo {pages} {594} (\bibinfo {year} {1976})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Zarzuela}\ \emph {et~al.}(2019)\citenamefont
+  {Zarzuela}, \citenamefont {Ochoa},\ and\ \citenamefont
+  {Tserkovnyak}}]{Zarzuela2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Zarzuela}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Ochoa}},\
+  and\ \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Tserkovnyak}},\
+  }\href {https://doi.org/10.1103/PhysRevB.100.054426} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {100}},\
+  \bibinfo {pages} {054426} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Anderson}\ and\ \citenamefont
+  {Toulouse}(1977)}]{AndersonToulouse1977}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~W.}\ \bibnamefont
+  {Anderson}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Toulouse}},\ }\href {https://doi.org/10.1103/PhysRevLett.38.508} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {38}},\ \bibinfo {pages} {508} (\bibinfo {year} {1977})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Belavin}\ and\ \citenamefont
+  {Polyakov}(1975)}]{BelavinPolyakov1975}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont
+  {Belavin}}\ and\ \bibinfo {author} {\bibfnamefont {A.~M.}\ \bibnamefont
+  {Polyakov}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {JETP
+  Lett.}\ }\textbf {\bibinfo {volume} {22}},\ \bibinfo {pages} {245} (\bibinfo
+  {year} {1975})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rybakov}\ \emph {et~al.}(2025)\citenamefont
+  {Rybakov}, \citenamefont {Eriksson},\ and\ \citenamefont
+  {Kiselev}}]{Rybakov2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~N.}\ \bibnamefont
+  {Rybakov}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Eriksson}},\
+  and\ \bibinfo {author} {\bibfnamefont {N.~S.}\ \bibnamefont {Kiselev}},\
+  }\href {https://doi.org/10.1103/PhysRevB.111.134417} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {111}},\
+  \bibinfo {pages} {134417} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bogdanov}\ and\ \citenamefont
+  {Hubert}(1994)}]{BogdanovHubert1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~N.}\ \bibnamefont
+  {Bogdanov}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Hubert}},\ }\href {https://doi.org/10.1016/0304-8853(94)90046-9} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Magn. Magn. Mater.}\ }\textbf {\bibinfo
+  {volume} {138}},\ \bibinfo {pages} {255} (\bibinfo {year}
+  {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tan}\ \emph {et~al.}(2024)\citenamefont {Tan},
+  \citenamefont {Jani}, \citenamefont {H{\"o}gen} \emph {et~al.}}]{Tan2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~K.~C.}\
+  \bibnamefont {Tan}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Jani}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {H{\"o}gen}},
+  \emph {et~al.},\ }\href {https://doi.org/10.1038/s41563-023-01737-4}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Mater.}\ }\textbf {\bibinfo
+  {volume} {23}},\ \bibinfo {pages} {205} (\bibinfo {year} {2024})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {E}\ \emph {et~al.}(2007)\citenamefont {E},
+  \citenamefont {Ren},\ and\ \citenamefont {Vanden-Eijnden}}]{E2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {E}},
+  \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Ren}},\ and\ \bibinfo
+  {author} {\bibfnamefont {E.}~\bibnamefont {Vanden-Eijnden}},\ }\href
+  {https://doi.org/10.1063/1.2720838} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Chem. Phys.}\ }\textbf {\bibinfo {volume} {126}},\ \bibinfo
+  {pages} {164103} (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\end{thebibliography}%
